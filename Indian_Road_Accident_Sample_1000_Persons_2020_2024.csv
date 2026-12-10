@@ -1,0 +1,1001 @@
+﻿Person Name,Age,Type of Accident,Death or Alive,Address,Vehicle Type,Accident Date,State,Year
+Damini Guha,52,Hit and Run,Alive,"Kargil, Ladakh",Car,2020-01-02,Ladakh,2020
+Champak Cherian,60,Single-vehicle Crash,Dead,"Gwalior, Madhya Pradesh",Car,2020-01-02,Madhya Pradesh,2020
+Lakshit Patil,48,Intersection Collision,Alive,"Naharlagun, Arunachal Pradesh",SUV,2020-01-03,Arunachal Pradesh,2020
+Ekanta Doshi,69,Side-impact Collision,Alive,"Kollam, Kerala",Scooter,2020-01-04,Kerala,2020
+Anmol Chanda,61,Side-impact Collision,Dead,"Kozhikode, Kerala",Truck,2020-01-05,Kerala,2020
+Matthew Gala,56,Rear-end Collision,Alive,"Salem, Tamil Nadu",Truck,2020-01-06,Tamil Nadu,2020
+Mitesh Bassi,25,Vehicle-Pedestrian Collision,Alive,"Karol Bagh, Delhi",Bus,2020-01-09,Delhi,2020
+Lakshmi Vohra,42,Pedestrian Accident,Alive,"Hyderabad, Telangana",Motorcycle,2020-01-09,Telangana,2020
+Tanvi Wable,58,Intersection Collision,Alive,"Rishikesh, Uttarakhand",SUV,2020-01-09,Uttarakhand,2020
+Geetika Manne,70,Rollover,Alive,"Bilaspur, Chhattisgarh",SUV,2020-01-12,Chhattisgarh,2020
+Nathaniel Choudhary,25,Intersection Collision,Alive,"Chandigarh, Chandigarh",Bus,2020-01-14,Chandigarh,2020
+Oeshi Nadkarni,78,Single-vehicle Crash,Dead,"Champhai, Mizoram",Bus,2020-01-20,Mizoram,2020
+Ubika Keer,74,Vehicle-Pedestrian Collision,Alive,"Gyalshing, Sikkim",Truck,2020-01-21,Sikkim,2020
+Vihaan Brar,63,Side-impact Collision,Alive,"Karol Bagh, Delhi",Motorcycle,2020-01-24,Delhi,2020
+Ekaraj Wable,56,Single-vehicle Crash,Alive,"Gaya, Bihar",Bicycle,2020-01-27,Bihar,2020
+Leena Ratta,40,Vehicle-Pedestrian Collision,Alive,"Chandigarh, Chandigarh",Van,2020-02-03,Chandigarh,2020
+Wyatt Patel,62,Multi-vehicle Collision,Alive,"Belagavi, Karnataka",Van,2020-02-03,Karnataka,2020
+Laksh Barad,77,Hit and Run,Alive,"Bengaluru, Karnataka",Truck,2020-02-06,Karnataka,2020
+Harini Aurora,31,Single-vehicle Crash,Alive,"Namchi, Sikkim",Bus,2020-02-06,Sikkim,2020
+Warhi Nagar,19,Rear-end Collision,Alive,"Kolkata, West Bengal",Truck,2020-02-07,West Bengal,2020
+Viraj Prasad,18,Vehicle-Pedestrian Collision,Dead,"Bhopal, Madhya Pradesh",Pedestrian,2020-02-08,Madhya Pradesh,2020
+Zansi Peri,68,Rear-end Collision,Dead,"Mysuru, Karnataka",Car,2020-02-10,Karnataka,2020
+Kavya Dey,32,Multi-vehicle Collision,Alive,"Bilaspur, Chhattisgarh",Van,2020-02-11,Chhattisgarh,2020
+Zayan Reddy,25,Vehicle-Pedestrian Collision,Alive,"Kargil, Ladakh",Car,2020-02-15,Ladakh,2020
+Janaki Lanka,26,Multi-vehicle Collision,Alive,"Solan, Himachal Pradesh",Bicycle,2020-02-20,Himachal Pradesh,2020
+Wakeeta Bhasin,43,Vehicle-Pedestrian Collision,Alive,"Dimapur, Nagaland",Auto-rickshaw,2020-02-20,Nagaland,2020
+Andrew Gour,52,Pedestrian Accident,Dead,"Puri, Odisha",Pedestrian,2020-02-21,Odisha,2020
+Yuvraj Deep,45,Pedestrian Accident,Dead,"Nashik, Maharashtra",Auto-rickshaw,2020-02-25,Maharashtra,2020
+Balhaar Upadhyay,26,Hit and Run,Alive,"Solan, Himachal Pradesh",Van,2020-02-26,Himachal Pradesh,2020
+Indali Agate,27,Rollover,Alive,"Panaji, Goa",Van,2020-02-28,Goa,2020
+Garima Hayre,33,Pedestrian Accident,Alive,"Kozhikode, Kerala",Motorcycle,2020-02-28,Kerala,2020
+Megha Das,77,Rollover,Alive,"Vasco da Gama, Goa",Scooter,2020-03-04,Goa,2020
+Deepa Kannan,20,Pedestrian Accident,Alive,"Mangaluru, Karnataka",Bus,2020-03-05,Karnataka,2020
+Manan Natt,77,Single-vehicle Crash,Dead,"Gangtok, Sikkim",SUV,2020-03-08,Sikkim,2020
+Gayathri Khare,48,Rollover,Dead,"Kargil, Ladakh",Auto-rickshaw,2020-03-09,Ladakh,2020
+Waida Sarkar,76,Head-on Collision,Alive,"Pasighat, Arunachal Pradesh",Truck,2020-03-10,Arunachal Pradesh,2020
+Anthony Kaul,23,Hit and Run,Dead,"Raipur, Chhattisgarh",Van,2020-03-10,Chhattisgarh,2020
+Azaan Kar,68,Pedestrian Accident,Alive,"Dimapur, Nagaland",SUV,2020-03-12,Nagaland,2020
+Jagat Sharma,54,Multi-vehicle Collision,Alive,"Durgapur, West Bengal",Bus,2020-03-14,West Bengal,2020
+Quincy Salvi,24,Single-vehicle Crash,Dead,"Puducherry, Puducherry",Motorcycle,2020-03-17,Puducherry,2020
+Ijaya Sangha,49,Vehicle-Pedestrian Collision,Alive,"Durg, Chhattisgarh",Van,2020-03-23,Chhattisgarh,2020
+Yagnesh Iyer,58,Intersection Collision,Alive,"Gyalshing, Sikkim",Auto-rickshaw,2020-03-24,Sikkim,2020
+Zinal Srivastava,29,Vehicle-Pedestrian Collision,Dead,"Puri, Odisha",Van,2020-03-29,Odisha,2020
+Yutika Kothari,45,Head-on Collision,Dead,"Ambala, Haryana",Bicycle,2020-04-04,Haryana,2020
+Zilmil Pal,70,Single-vehicle Crash,Alive,"New Delhi, Delhi",Pedestrian,2020-04-06,Delhi,2020
+Garima Kala,60,Multi-vehicle Collision,Alive,"Agra, Uttar Pradesh",Scooter,2020-04-06,Uttar Pradesh,2020
+Darsh Desai,66,Pedestrian Accident,Alive,"Madurai, Tamil Nadu",Car,2020-04-08,Tamil Nadu,2020
+Hamsini Varma,36,Multi-vehicle Collision,Alive,"Imphal, Manipur",Scooter,2020-04-14,Manipur,2020
+Zashil Gala,38,Rear-end Collision,Dead,"Diglipur, Andaman and Nicobar Islands",Scooter,2020-04-16,Andaman and Nicobar Islands,2020
+Xalak Magar,68,Pedestrian Accident,Alive,"Vadodara, Gujarat",Auto-rickshaw,2020-04-18,Gujarat,2020
+William Raval,61,Single-vehicle Crash,Alive,"Kargil, Ladakh",Car,2020-04-18,Ladakh,2020
+Eiravati Buch,48,Multi-vehicle Collision,Alive,"Tezpur, Assam",Scooter,2020-04-20,Assam,2020
+Frederick Padmanabhan,59,Multi-vehicle Collision,Alive,"Jalandhar, Punjab",Bicycle,2020-04-20,Punjab,2020
+Varenya Barad,46,Multi-vehicle Collision,Alive,"Karimnagar, Telangana",Bicycle,2020-04-21,Telangana,2020
+Vivaan Kumer,73,Rear-end Collision,Dead,"Darbhanga, Bihar",SUV,2020-05-01,Bihar,2020
+Yashodhara Dara,73,Rear-end Collision,Alive,"Kochi, Kerala",Truck,2020-05-03,Kerala,2020
+Vinaya Baral,69,Side-impact Collision,Alive,"Lunglei, Mizoram",Pedestrian,2020-05-04,Mizoram,2020
+Vaishnavi Ganesan,22,Intersection Collision,Alive,"Kargil, Ladakh",Motorcycle,2020-05-05,Ladakh,2020
+Warhi Loyal,52,Single-vehicle Crash,Alive,"Coimbatore, Tamil Nadu",Van,2020-05-06,Tamil Nadu,2020
+Azad Pal,43,Head-on Collision,Alive,"Baramulla, Jammu and Kashmir",Bus,2020-05-12,Jammu and Kashmir,2020
+Pranav Sidhu,33,Side-impact Collision,Alive,"Kavaratti, Lakshadweep",Van,2020-05-14,Lakshadweep,2020
+Libni Thaker,29,Side-impact Collision,Dead,"Thrissur, Kerala",Motorcycle,2020-05-15,Kerala,2020
+Vaishnavi Sastry,33,Head-on Collision,Dead,"Visakhapatnam, Andhra Pradesh",Motorcycle,2020-05-18,Andhra Pradesh,2020
+Ekantika Taneja,18,Multi-vehicle Collision,Dead,"Durg, Chhattisgarh",Motorcycle,2020-05-20,Chhattisgarh,2020
+Raksha Chada,75,Pedestrian Accident,Dead,"Agra, Uttar Pradesh",Truck,2020-05-21,Uttar Pradesh,2020
+Anvi Loke,28,Intersection Collision,Alive,"Hazaribagh, Jharkhand",Van,2020-05-24,Jharkhand,2020
+Ayaan Sant,67,Intersection Collision,Alive,"Vasco da Gama, Goa",SUV,2020-05-26,Goa,2020
+Jasmit Palan,19,Intersection Collision,Alive,"Bokaro, Jharkhand",SUV,2020-05-27,Jharkhand,2020
+Mugdha Sura,33,Rollover,Alive,"Karimnagar, Telangana",Bus,2020-05-28,Telangana,2020
+Damyanti Raja,73,Pedestrian Accident,Alive,"Dwarka, Delhi",Pedestrian,2020-05-29,Delhi,2020
+Xiti Manda,68,Rear-end Collision,Alive,"Ludhiana, Punjab",Auto-rickshaw,2020-05-29,Punjab,2020
+Arunima Deshpande,37,Side-impact Collision,Dead,"Margao, Goa",Bicycle,2020-05-31,Goa,2020
+Madhav Oommen,34,Hit and Run,Alive,"Coimbatore, Tamil Nadu",Bus,2020-05-31,Tamil Nadu,2020
+Alka Ranganathan,69,Single-vehicle Crash,Alive,"Agatti, Lakshadweep",Truck,2020-06-04,Lakshadweep,2020
+Agastya Padmanabhan,32,Head-on Collision,Alive,"Panaji, Goa",Van,2020-06-08,Goa,2020
+Forum Shanker,72,Vehicle-Pedestrian Collision,Alive,"Belagavi, Karnataka",Auto-rickshaw,2020-06-08,Karnataka,2020
+Lopa Chadha,34,Rear-end Collision,Alive,"Tura, Meghalaya",Bicycle,2020-06-09,Meghalaya,2020
+Zarna Narula,50,Rear-end Collision,Alive,"Guntur, Andhra Pradesh",Car,2020-06-12,Andhra Pradesh,2020
+Harita Lad,78,Single-vehicle Crash,Alive,"Chandigarh, Chandigarh",Bus,2020-06-14,Chandigarh,2020
+Falguni Sarma,43,Rollover,Alive,"Kurnool, Andhra Pradesh",Bicycle,2020-06-16,Andhra Pradesh,2020
+Dalbir Krishna,55,Rollover,Alive,"Agra, Uttar Pradesh",Bicycle,2020-06-16,Uttar Pradesh,2020
+Jason Seshadri,57,Rollover,Alive,"Dwarka, Delhi",Van,2020-06-17,Delhi,2020
+Damyanti Rajan,19,Multi-vehicle Collision,Dead,"Port Blair, Andaman and Nicobar Islands",Auto-rickshaw,2020-06-18,Andaman and Nicobar Islands,2020
+Nirja Sura,47,Pedestrian Accident,Alive,"Namchi, Sikkim",Bicycle,2020-06-18,Sikkim,2020
+Keya Hayer,76,Single-vehicle Crash,Alive,"Yanam, Puducherry",Pedestrian,2020-06-20,Puducherry,2020
+Varsha Bhagat,41,Hit and Run,Alive,"Imphal, Manipur",Car,2020-06-22,Manipur,2020
+Yash Warrior,76,Head-on Collision,Alive,"Puducherry, Puducherry",Motorcycle,2020-06-24,Puducherry,2020
+Shravya Sur,64,Single-vehicle Crash,Alive,"Chennai, Tamil Nadu",SUV,2020-06-28,Tamil Nadu,2020
+Gagan Hans,35,Head-on Collision,Alive,"Bilaspur, Chhattisgarh",Truck,2020-07-01,Chhattisgarh,2020
+Fariq Rattan,80,Multi-vehicle Collision,Alive,"Kurnool, Andhra Pradesh",Van,2020-07-03,Andhra Pradesh,2020
+Yatan Bhakta,45,Head-on Collision,Alive,"Silchar, Assam",Truck,2020-07-04,Assam,2020
+Qushi Sem,51,Vehicle-Pedestrian Collision,Dead,"Dimapur, Nagaland",Scooter,2020-07-07,Nagaland,2020
+Anay Oak,71,Side-impact Collision,Dead,"Kullu, Himachal Pradesh",Auto-rickshaw,2020-07-08,Himachal Pradesh,2020
+Isaiah Mutti,59,Pedestrian Accident,Alive,"Kochi, Kerala",Auto-rickshaw,2020-07-10,Kerala,2020
+Elijah Sarin,23,Intersection Collision,Alive,"Kohima, Nagaland",Car,2020-07-11,Nagaland,2020
+Wyatt Magar,79,Hit and Run,Alive,"Shillong, Meghalaya",Bicycle,2020-07-14,Meghalaya,2020
+Ria Khanna,48,Rollover,Alive,"Bhagalpur, Bihar",Motorcycle,2020-07-17,Bihar,2020
+Ijaya Balan,24,Rear-end Collision,Alive,"Ujjain, Madhya Pradesh",Bicycle,2020-07-19,Madhya Pradesh,2020
+Logan Grewal,55,Head-on Collision,Alive,"Dwarka, Delhi",Car,2020-07-20,Delhi,2020
+Triveni Raghavan,50,Intersection Collision,Dead,"Karaikal, Puducherry",SUV,2020-07-21,Puducherry,2020
+Yasti Patel,31,Pedestrian Accident,Alive,"Kargil, Ladakh",Van,2020-07-25,Ladakh,2020
+Quincy Mangal,80,Rear-end Collision,Alive,"Bhilai, Chhattisgarh",Bicycle,2020-07-31,Chhattisgarh,2020
+Nilima Sridhar,67,Pedestrian Accident,Alive,"Kollam, Kerala",Bicycle,2020-08-01,Kerala,2020
+Rishi Kumer,22,Head-on Collision,Alive,"Margao, Goa",Car,2020-08-02,Goa,2020
+Elijah Bhatti,46,Vehicle-Pedestrian Collision,Alive,"Srinagar, Jammu and Kashmir",Scooter,2020-08-03,Jammu and Kashmir,2020
+Adweta Soman,28,Multi-vehicle Collision,Alive,"Patna, Bihar",Van,2020-08-06,Bihar,2020
+Tristan Bhardwaj,65,Side-impact Collision,Alive,"Thrissur, Kerala",Bus,2020-08-06,Kerala,2020
+Wyatt Ram,46,Intersection Collision,Dead,"Port Blair, Andaman and Nicobar Islands",Bus,2020-08-08,Andaman and Nicobar Islands,2020
+Yash Sachdev,75,Head-on Collision,Alive,"Kailashahar, Tripura",Bus,2020-08-09,Tripura,2020
+Ishanvi Bala,71,Multi-vehicle Collision,Alive,"Baramulla, Jammu and Kashmir",Car,2020-08-10,Jammu and Kashmir,2020
+Bahadurjit Prashad,18,Pedestrian Accident,Alive,"Daman, Dadra and Nagar Haveli and Daman and Diu",Truck,2020-08-15,Dadra and Nagar Haveli and Daman and Diu,2020
+Ati Dube,70,Rear-end Collision,Alive,"Gangtok, Sikkim",Bicycle,2020-08-15,Sikkim,2020
+Kashish Keer,29,Side-impact Collision,Alive,"Siliguri, West Bengal",Motorcycle,2020-08-18,West Bengal,2020
+Vedhika Golla,30,Single-vehicle Crash,Alive,"Muzaffarpur, Bihar",Bicycle,2020-08-19,Bihar,2020
+Nidra Butala,36,Rear-end Collision,Alive,"Vijayawada, Andhra Pradesh",Pedestrian,2020-08-21,Andhra Pradesh,2020
+Charvi Menon,69,Intersection Collision,Alive,"Khammam, Telangana",Car,2020-08-25,Telangana,2020
+Janya Thaman,50,Multi-vehicle Collision,Alive,"Varanasi, Uttar Pradesh",Auto-rickshaw,2020-08-27,Uttar Pradesh,2020
+Dalbir Dugar,39,Intersection Collision,Alive,"Gwalior, Madhya Pradesh",Van,2020-08-28,Madhya Pradesh,2020
+Ronith Dugar,41,Rollover,Alive,"Kochi, Kerala",Auto-rickshaw,2020-08-29,Kerala,2020
+Amruta Jayaraman,59,Rear-end Collision,Alive,"Kolkata, West Bengal",Truck,2020-08-31,West Bengal,2020
+Panini Golla,60,Intersection Collision,Dead,"Jamshedpur, Jharkhand",Car,2020-09-01,Jharkhand,2020
+Radha Dhar,60,Single-vehicle Crash,Alive,"Leh, Ladakh",Car,2020-09-01,Ladakh,2020
+Orinder Handa,71,Single-vehicle Crash,Alive,"Kavaratti, Lakshadweep",Motorcycle,2020-09-04,Lakshadweep,2020
+Victor Bhargava,53,Multi-vehicle Collision,Dead,"Sambalpur, Odisha",Scooter,2020-09-05,Odisha,2020
+Udant Loke,22,Single-vehicle Crash,Alive,"Jaipur, Rajasthan",Bus,2020-09-09,Rajasthan,2020
+Oscar Kibe,54,Pedestrian Accident,Alive,"Chandigarh, Chandigarh",Bus,2020-09-11,Chandigarh,2020
+Tejas Bhatia,36,Rear-end Collision,Alive,"Asansol, West Bengal",Bus,2020-09-14,West Bengal,2020
+Liam Baria,78,Single-vehicle Crash,Alive,"Vadodara, Gujarat",Pedestrian,2020-09-18,Gujarat,2020
+Ekaraj Chokshi,48,Hit and Run,Alive,"Ujjain, Madhya Pradesh",SUV,2020-09-19,Madhya Pradesh,2020
+Tarak Divan,38,Rollover,Dead,"Hyderabad, Telangana",SUV,2020-09-19,Telangana,2020
+Anmol Karan,31,Vehicle-Pedestrian Collision,Dead,"Baramulla, Jammu and Kashmir",Pedestrian,2020-09-23,Jammu and Kashmir,2020
+Chakradhar Bhagat,44,Vehicle-Pedestrian Collision,Alive,"Muzaffarpur, Bihar",Van,2020-09-30,Bihar,2020
+Gabriel Natarajan,64,Intersection Collision,Alive,"Nizamabad, Telangana",Motorcycle,2020-09-30,Telangana,2020
+Azad Narula,26,Pedestrian Accident,Alive,"Kargil, Ladakh",Motorcycle,2020-10-01,Ladakh,2020
+Darika Yohannan,77,Head-on Collision,Alive,"Kargil, Ladakh",Car,2020-10-02,Ladakh,2020
+Anusha Chandran,54,Hit and Run,Alive,"Silchar, Assam",Van,2020-10-04,Assam,2020
+Indrajit Baria,37,Intersection Collision,Alive,"Roorkee, Uttarakhand",SUV,2020-10-05,Uttarakhand,2020
+Neel Dave,46,Intersection Collision,Dead,"Amritsar, Punjab",Scooter,2020-10-08,Punjab,2020
+Lila Bhattacharyya,62,Rollover,Alive,"Jorhat, Assam",Truck,2020-10-09,Assam,2020
+Irya Bumb,27,Head-on Collision,Alive,"Srinagar, Jammu and Kashmir",Bus,2020-10-10,Jammu and Kashmir,2020
+Tanay Kothari,66,Pedestrian Accident,Alive,"Patiala, Punjab",Motorcycle,2020-10-10,Punjab,2020
+Mitesh Saxena,28,Rollover,Alive,"Belagavi, Karnataka",Van,2020-10-11,Karnataka,2020
+Lakshit Dhillon,65,Side-impact Collision,Alive,"Sambalpur, Odisha",Car,2020-10-12,Odisha,2020
+Raghav Arora,45,Hit and Run,Alive,"Gangtok, Sikkim",Van,2020-10-12,Sikkim,2020
+Chanchal Prashad,39,Rear-end Collision,Alive,"Kanpur, Uttar Pradesh",Auto-rickshaw,2020-10-12,Uttar Pradesh,2020
+Krishna Ramakrishnan,52,Hit and Run,Alive,"Dharmanagar, Tripura",Car,2020-10-17,Tripura,2020
+Nisha Seth,62,Vehicle-Pedestrian Collision,Alive,"Dimapur, Nagaland",Pedestrian,2020-10-19,Nagaland,2020
+George Jha,64,Vehicle-Pedestrian Collision,Alive,"Belagavi, Karnataka",Bus,2020-10-21,Karnataka,2020
+Chakradev Thaker,56,Head-on Collision,Alive,"Chandigarh, Chandigarh",Bicycle,2020-10-24,Chandigarh,2020
+Nirja Dasgupta,33,Single-vehicle Crash,Alive,"New Delhi, Delhi",Car,2020-10-26,Delhi,2020
+Nidra Sabharwal,50,Pedestrian Accident,Dead,"Aizawl, Mizoram",Scooter,2020-10-26,Mizoram,2020
+Anamika Pillay,36,Pedestrian Accident,Alive,"Ludhiana, Punjab",Truck,2020-10-30,Punjab,2020
+Nakul Peri,64,Side-impact Collision,Dead,"Jabalpur, Madhya Pradesh",Truck,2020-10-31,Madhya Pradesh,2020
+Advay Zachariah,27,Rollover,Alive,"Kohima, Nagaland",Bus,2020-11-01,Nagaland,2020
+Panini Doshi,53,Hit and Run,Alive,"Bhilai, Chhattisgarh",Van,2020-11-02,Chhattisgarh,2020
+Brinda Khare,31,Head-on Collision,Alive,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",Motorcycle,2020-11-04,Dadra and Nagar Haveli and Daman and Diu,2020
+Omya Ahuja,64,Intersection Collision,Dead,"Kohima, Nagaland",SUV,2020-11-06,Nagaland,2020
+Triya Krishnamurthy,20,Vehicle-Pedestrian Collision,Dead,"Tura, Meghalaya",Pedestrian,2020-11-09,Meghalaya,2020
+Jagvi Banerjee,28,Rear-end Collision,Alive,"Kavaratti, Lakshadweep",Bus,2020-11-16,Lakshadweep,2020
+Falan More,79,Single-vehicle Crash,Alive,"Indore, Madhya Pradesh",SUV,2020-11-19,Madhya Pradesh,2020
+Bhavya Pai,80,Pedestrian Accident,Alive,"Nashik, Maharashtra",Truck,2020-11-20,Maharashtra,2020
+Aarush Gulati,70,Side-impact Collision,Alive,"Dehradun, Uttarakhand",SUV,2020-11-22,Uttarakhand,2020
+Kashvi Khatri,27,Single-vehicle Crash,Alive,"Mumbai, Maharashtra",Scooter,2020-11-23,Maharashtra,2020
+Logan Hayre,37,Pedestrian Accident,Alive,"Mumbai, Maharashtra",Scooter,2020-11-25,Maharashtra,2020
+Wahab Gandhi,29,Rollover,Alive,"Khammam, Telangana",Scooter,2020-11-29,Telangana,2020
+Yasti Mangat,18,Single-vehicle Crash,Alive,"Ahmedabad, Gujarat",Bicycle,2020-11-30,Gujarat,2020
+Sanya Mallick,38,Pedestrian Accident,Alive,"Pune, Maharashtra",Bus,2020-12-01,Maharashtra,2020
+Krishna Zachariah,62,Vehicle-Pedestrian Collision,Alive,"New Delhi, Delhi",Auto-rickshaw,2020-12-03,Delhi,2020
+Orinder Bera,25,Pedestrian Accident,Alive,"Srinagar, Jammu and Kashmir",Van,2020-12-15,Jammu and Kashmir,2020
+Jonathan Kota,23,Intersection Collision,Alive,"Churachandpur, Manipur",Van,2020-12-15,Manipur,2020
+Yauvani Sathe,31,Rear-end Collision,Alive,"Champhai, Mizoram",Van,2020-12-15,Mizoram,2020
+Yashvi Mukhopadhyay,58,Rollover,Alive,"Bhilai, Chhattisgarh",SUV,2020-12-23,Chhattisgarh,2020
+Yuvraj Palla,29,Rollover,Dead,"Nagpur, Maharashtra",SUV,2020-12-24,Maharashtra,2020
+Rachana Desai,79,Intersection Collision,Alive,"Puri, Odisha",Bicycle,2020-12-24,Odisha,2020
+Shivansh Wali,51,Vehicle-Pedestrian Collision,Alive,"Diglipur, Andaman and Nicobar Islands",Auto-rickshaw,2020-12-26,Andaman and Nicobar Islands,2020
+Victor Choudhury,77,Rear-end Collision,Alive,"Leh, Ladakh",Van,2020-12-26,Ladakh,2020
+Theodore Mannan,45,Single-vehicle Crash,Alive,"New Delhi, Delhi",Auto-rickshaw,2020-12-27,Delhi,2020
+Lucky Doshi,60,Head-on Collision,Alive,"Vasco da Gama, Goa",Pedestrian,2020-12-27,Goa,2020
+Frado D’Alia,54,Single-vehicle Crash,Alive,"Kullu, Himachal Pradesh",Bicycle,2020-12-30,Himachal Pradesh,2020
+Janya Narayanan,75,Vehicle-Pedestrian Collision,Alive,"Belagavi, Karnataka",SUV,2021-01-01,Karnataka,2021
+Jairaj Sethi,46,Rear-end Collision,Dead,"Dharamshala, Himachal Pradesh",Motorcycle,2021-01-03,Himachal Pradesh,2021
+Xavier Sem,37,Pedestrian Accident,Dead,"Karimnagar, Telangana",Auto-rickshaw,2021-01-05,Telangana,2021
+Balendra Shanker,35,Hit and Run,Alive,"Chandigarh, Chandigarh",Pedestrian,2021-01-10,Chandigarh,2021
+Januja Golla,23,Pedestrian Accident,Alive,"Shillong, Meghalaya",Bicycle,2021-01-12,Meghalaya,2021
+Advaith Suri,36,Single-vehicle Crash,Alive,"Diglipur, Andaman and Nicobar Islands",Van,2021-01-15,Andaman and Nicobar Islands,2021
+Yachana Issac,40,Intersection Collision,Alive,"Tawang, Arunachal Pradesh",Motorcycle,2021-01-16,Arunachal Pradesh,2021
+Henry Wable,59,Rollover,Alive,"Shimla, Himachal Pradesh",Car,2021-01-16,Himachal Pradesh,2021
+Logan Randhawa,28,Intersection Collision,Alive,"Belagavi, Karnataka",Van,2021-01-16,Karnataka,2021
+Banjeet Kashyap,34,Pedestrian Accident,Alive,"Leh, Ladakh",Van,2021-01-17,Ladakh,2021
+Ekansh Sachdev,52,Single-vehicle Crash,Alive,"Bhagalpur, Bihar",Van,2021-01-18,Bihar,2021
+Gunbir Sule,19,Rollover,Alive,"Yanam, Puducherry",Scooter,2021-01-18,Puducherry,2021
+Aarnav Mody,19,Rear-end Collision,Alive,"Ambala, Haryana",Pedestrian,2021-01-21,Haryana,2021
+Rajeshri Contractor,38,Rollover,Alive,"Gyalshing, Sikkim",Car,2021-01-22,Sikkim,2021
+Kavya Shetty,69,Single-vehicle Crash,Alive,"Daman, Dadra and Nagar Haveli and Daman and Diu",Car,2021-01-26,Dadra and Nagar Haveli and Daman and Diu,2021
+Hemangini Upadhyay,71,Multi-vehicle Collision,Alive,"Chandigarh, Chandigarh",Car,2021-01-31,Chandigarh,2021
+Kai Batta,70,Vehicle-Pedestrian Collision,Alive,"Kargil, Ladakh",Bus,2021-01-31,Ladakh,2021
+Zashil Gokhale,46,Multi-vehicle Collision,Alive,"Agartala, Tripura",Bicycle,2021-02-02,Tripura,2021
+Tanmayi Bajaj,27,Vehicle-Pedestrian Collision,Alive,"Asansol, West Bengal",Bus,2021-02-02,West Bengal,2021
+Yashvi Oommen,47,Vehicle-Pedestrian Collision,Alive,"Siliguri, West Bengal",Bicycle,2021-02-03,West Bengal,2021
+Ridhi Agate,68,Single-vehicle Crash,Alive,"Tiruchirappalli, Tamil Nadu",Auto-rickshaw,2021-02-05,Tamil Nadu,2021
+Patrick Saha,53,Intersection Collision,Alive,"Tezpur, Assam",Truck,2021-02-07,Assam,2021
+Fariq Rastogi,80,Intersection Collision,Alive,"Coimbatore, Tamil Nadu",Auto-rickshaw,2021-02-07,Tamil Nadu,2021
+Xalak Mody,33,Single-vehicle Crash,Alive,"Karaikal, Puducherry",Auto-rickshaw,2021-02-08,Puducherry,2021
+Warhi Shroff,36,Single-vehicle Crash,Alive,"Haldwani, Uttarakhand",Bicycle,2021-02-08,Uttarakhand,2021
+Maya Jhaveri,30,Intersection Collision,Alive,"Ujjain, Madhya Pradesh",Car,2021-02-14,Madhya Pradesh,2021
+Zashil Bahri,49,Hit and Run,Alive,"Tirupati, Andhra Pradesh",Pedestrian,2021-02-22,Andhra Pradesh,2021
+Champak Shanker,59,Head-on Collision,Alive,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",Van,2021-02-28,Dadra and Nagar Haveli and Daman and Diu,2021
+Omisha Narula,45,Vehicle-Pedestrian Collision,Alive,"Bhubaneswar, Odisha",Van,2021-02-28,Odisha,2021
+Adya Deol,58,Head-on Collision,Alive,"Karaikal, Puducherry",Motorcycle,2021-02-28,Puducherry,2021
+Ekbal Char,53,Vehicle-Pedestrian Collision,Alive,"Bilaspur, Chhattisgarh",Bicycle,2021-03-05,Chhattisgarh,2021
+Ekansh Reddy,35,Pedestrian Accident,Alive,"Srinagar, Jammu and Kashmir",Motorcycle,2021-03-06,Jammu and Kashmir,2021
+Lakshit Pradhan,51,Rollover,Alive,"Kanpur, Uttar Pradesh",Truck,2021-03-07,Uttar Pradesh,2021
+Nikita Ram,63,Head-on Collision,Alive,"Patna, Bihar",Bicycle,2021-03-08,Bihar,2021
+Fitan Nazareth,76,Intersection Collision,Dead,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",Bus,2021-03-08,Dadra and Nagar Haveli and Daman and Diu,2021
+Gagan Varkey,36,Rear-end Collision,Alive,"Ludhiana, Punjab",Scooter,2021-03-11,Punjab,2021
+Meera Raman,29,Rear-end Collision,Dead,"Lunglei, Mizoram",Scooter,2021-03-15,Mizoram,2021
+Devika Vora,46,Multi-vehicle Collision,Alive,"Agartala, Tripura",Truck,2021-03-16,Tripura,2021
+Parth Chanda,62,Pedestrian Accident,Alive,"Kargil, Ladakh",SUV,2021-03-18,Ladakh,2021
+Yash Parsa,44,Intersection Collision,Dead,"Tezpur, Assam",Pedestrian,2021-03-19,Assam,2021
+Ucchal Singhal,68,Hit and Run,Dead,"Port Blair, Andaman and Nicobar Islands",Auto-rickshaw,2021-03-27,Andaman and Nicobar Islands,2021
+Alexander Mall,75,Intersection Collision,Dead,"Kozhikode, Kerala",Scooter,2021-03-30,Kerala,2021
+Ubika Sandhu,41,Head-on Collision,Dead,"Imphal, Manipur",Motorcycle,2021-03-31,Manipur,2021
+Sanya Mitter,23,Rollover,Alive,"Udaipur, Tripura",SUV,2021-03-31,Tripura,2021
+Siya Atwal,64,Pedestrian Accident,Alive,"Karol Bagh, Delhi",Bicycle,2021-04-01,Delhi,2021
+Ekalinga Roy,74,Vehicle-Pedestrian Collision,Dead,"Gwalior, Madhya Pradesh",Van,2021-04-01,Madhya Pradesh,2021
+Pranit Brar,74,Vehicle-Pedestrian Collision,Alive,"Korba, Chhattisgarh",Bus,2021-04-02,Chhattisgarh,2021
+Reva Bora,28,Pedestrian Accident,Dead,"Chhatrapati Sambhajinagar, Maharashtra",Truck,2021-04-05,Maharashtra,2021
+Chakradhar Tak,73,Single-vehicle Crash,Alive,"Shillong, Meghalaya",Pedestrian,2021-04-09,Meghalaya,2021
+Zaitra Vaidya,50,Rollover,Alive,"Bengaluru, Karnataka",Motorcycle,2021-04-14,Karnataka,2021
+Rajeshri Venkatesh,70,Pedestrian Accident,Dead,"Dhanbad, Jharkhand",Bicycle,2021-04-15,Jharkhand,2021
+Netra Rama,54,Multi-vehicle Collision,Dead,"Dimapur, Nagaland",Pedestrian,2021-04-16,Nagaland,2021
+Yash Chandran,21,Rear-end Collision,Alive,"Jaipur, Rajasthan",Bicycle,2021-04-16,Rajasthan,2021
+Praneel Iyer,33,Multi-vehicle Collision,Alive,"Aizawl, Mizoram",Bicycle,2021-04-17,Mizoram,2021
+Ijaya More,71,Intersection Collision,Alive,"Champhai, Mizoram",Car,2021-04-21,Mizoram,2021
+Nidhi Desai,63,Multi-vehicle Collision,Alive,"Bhagalpur, Bihar",Motorcycle,2021-04-22,Bihar,2021
+Wakeeta Kakar,76,Multi-vehicle Collision,Alive,"Hazaribagh, Jharkhand",Scooter,2021-04-27,Jharkhand,2021
+Geetika Rastogi,43,Rear-end Collision,Dead,"Tura, Meghalaya",Pedestrian,2021-05-06,Meghalaya,2021
+Harshil Hayer,33,Multi-vehicle Collision,Alive,"Puri, Odisha",Bicycle,2021-05-07,Odisha,2021
+Champak Nayar,74,Pedestrian Accident,Dead,"Haldwani, Uttarakhand",Scooter,2021-05-07,Uttarakhand,2021
+Bhavini Khanna,57,Intersection Collision,Alive,"Patna, Bihar",Auto-rickshaw,2021-05-10,Bihar,2021
+Neelima Mann,46,Rear-end Collision,Dead,"Chandigarh, Chandigarh",Pedestrian,2021-05-12,Chandigarh,2021
+Andrew Karnik,27,Rollover,Alive,"Hyderabad, Telangana",Truck,2021-05-12,Telangana,2021
+Ojasvi Chaudhari,45,Pedestrian Accident,Dead,"Bilaspur, Chhattisgarh",Pedestrian,2021-05-14,Chhattisgarh,2021
+Saanvi Pandey,39,Rear-end Collision,Alive,"Kota, Rajasthan",Car,2021-05-14,Rajasthan,2021
+Aarna Dara,68,Rollover,Alive,"Nongpoh, Meghalaya",Car,2021-05-15,Meghalaya,2021
+Garima Barad,32,Intersection Collision,Alive,"Coimbatore, Tamil Nadu",SUV,2021-05-18,Tamil Nadu,2021
+Vrinda Raman,35,Rear-end Collision,Alive,"Indore, Madhya Pradesh",Van,2021-05-19,Madhya Pradesh,2021
+Anvi Chadha,41,Intersection Collision,Alive,"Mokokchung, Nagaland",Motorcycle,2021-05-19,Nagaland,2021
+Thomas Varty,80,Hit and Run,Dead,"Kargil, Ladakh",Truck,2021-05-20,Ladakh,2021
+Adya Deo,45,Side-impact Collision,Alive,"Churachandpur, Manipur",Bicycle,2021-05-23,Manipur,2021
+Oeshi Devi,38,Rear-end Collision,Alive,"Nizamabad, Telangana",Auto-rickshaw,2021-05-23,Telangana,2021
+Rajata Iyengar,35,Head-on Collision,Alive,"Lucknow, Uttar Pradesh",Car,2021-05-23,Uttar Pradesh,2021
+Imaran Magar,22,Vehicle-Pedestrian Collision,Alive,"Hubballi, Karnataka",Scooter,2021-05-24,Karnataka,2021
+Bhavya Wali,77,Single-vehicle Crash,Alive,"Gyalshing, Sikkim",Bus,2021-05-25,Sikkim,2021
+Yachana Ravi,65,Single-vehicle Crash,Alive,"Cuttack, Odisha",SUV,2021-05-27,Odisha,2021
+Aadi Nagy,29,Intersection Collision,Alive,"Vasco da Gama, Goa",SUV,2021-05-28,Goa,2021
+Neha Kapoor,53,Side-impact Collision,Dead,"Namchi, Sikkim",SUV,2021-05-28,Sikkim,2021
+Waida Bir,29,Rear-end Collision,Alive,"Dehradun, Uttarakhand",Van,2021-05-28,Uttarakhand,2021
+Irya Bhandari,41,Intersection Collision,Alive,"Bhilai, Chhattisgarh",Auto-rickshaw,2021-05-29,Chhattisgarh,2021
+Pranit Krishna,77,Side-impact Collision,Dead,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",Motorcycle,2021-05-30,Dadra and Nagar Haveli and Daman and Diu,2021
+Gautami Zachariah,58,Pedestrian Accident,Alive,"Pasighat, Arunachal Pradesh",Scooter,2021-06-05,Arunachal Pradesh,2021
+Oeshi Randhawa,46,Side-impact Collision,Alive,"Bhilai, Chhattisgarh",Car,2021-06-07,Chhattisgarh,2021
+Sudiksha Magar,23,Pedestrian Accident,Alive,"Mumbai, Maharashtra",Van,2021-06-08,Maharashtra,2021
+Ishwar Singh,47,Pedestrian Accident,Alive,"Srinagar, Jammu and Kashmir",Bus,2021-06-10,Jammu and Kashmir,2021
+Shivani Kibe,63,Intersection Collision,Alive,"Ahmedabad, Gujarat",Van,2021-06-11,Gujarat,2021
+Eiravati Sethi,53,Single-vehicle Crash,Alive,"Gaya, Bihar",Truck,2021-06-12,Bihar,2021
+Damini Dixit,36,Head-on Collision,Alive,"Ambala, Haryana",Van,2021-06-14,Haryana,2021
+Fariq Koshy,74,Rear-end Collision,Dead,"Ludhiana, Punjab",Car,2021-06-15,Punjab,2021
+Isaac Mody,43,Vehicle-Pedestrian Collision,Alive,"Kohima, Nagaland",Pedestrian,2021-06-16,Nagaland,2021
+Manan Chadha,41,Hit and Run,Alive,"Tura, Meghalaya",Truck,2021-06-17,Meghalaya,2021
+Dominic Karnik,63,Multi-vehicle Collision,Alive,"Ludhiana, Punjab",Pedestrian,2021-06-17,Punjab,2021
+Netra Bawa,43,Rollover,Alive,"Rohini, Delhi",Truck,2021-06-18,Delhi,2021
+Tamanna Ramakrishnan,55,Head-on Collision,Alive,"Itanagar, Arunachal Pradesh",Auto-rickshaw,2021-06-19,Arunachal Pradesh,2021
+Hritik Wable,65,Intersection Collision,Dead,"Kozhikode, Kerala",SUV,2021-06-19,Kerala,2021
+Vrishti Raval,77,Side-impact Collision,Alive,"Leh, Ladakh",Pedestrian,2021-06-19,Ladakh,2021
+Ekaja Raman,27,Hit and Run,Alive,"Durg, Chhattisgarh",Pedestrian,2021-06-22,Chhattisgarh,2021
+Ikbal Ranganathan,78,Intersection Collision,Alive,"Daman, Dadra and Nagar Haveli and Daman and Diu",Bus,2021-06-22,Dadra and Nagar Haveli and Daman and Diu,2021
+Qadim Palla,61,Rollover,Dead,"Ajmer, Rajasthan",Scooter,2021-06-22,Rajasthan,2021
+Finn Chander,30,Rear-end Collision,Alive,"Mandi, Himachal Pradesh",Bus,2021-06-24,Himachal Pradesh,2021
+Upadhriti Chadha,70,Multi-vehicle Collision,Alive,"Dhanbad, Jharkhand",Scooter,2021-06-24,Jharkhand,2021
+Manan Sachdeva,51,Intersection Collision,Alive,"Ranchi, Jharkhand",Truck,2021-06-28,Jharkhand,2021
+Balendra Sura,74,Single-vehicle Crash,Alive,"Bathinda, Punjab",Van,2021-06-29,Punjab,2021
+Pranit Nagarajan,64,Head-on Collision,Alive,"Leh, Ladakh",Auto-rickshaw,2021-07-01,Ladakh,2021
+Xalak Samra,37,Side-impact Collision,Alive,"Agatti, Lakshadweep",Bicycle,2021-07-05,Lakshadweep,2021
+Upkaar Shah,53,Head-on Collision,Alive,"Dibrugarh, Assam",SUV,2021-07-06,Assam,2021
+Andrew Modi,39,Rollover,Alive,"Warangal, Telangana",Pedestrian,2021-07-06,Telangana,2021
+Hritik Karpe,20,Rollover,Alive,"Jamshedpur, Jharkhand",Motorcycle,2021-07-08,Jharkhand,2021
+Ronith Narula,76,Vehicle-Pedestrian Collision,Alive,"Cuttack, Odisha",Bicycle,2021-07-08,Odisha,2021
+Chatura Rajan,70,Pedestrian Accident,Alive,"Agra, Uttar Pradesh",Bus,2021-07-08,Uttar Pradesh,2021
+Nathan Barman,72,Pedestrian Accident,Alive,"Gurugram, Haryana",Motorcycle,2021-07-09,Haryana,2021
+Brijesh Dugar,71,Single-vehicle Crash,Alive,"Leh, Ladakh",Motorcycle,2021-07-09,Ladakh,2021
+Saanvi Jani,66,Single-vehicle Crash,Dead,"Mokokchung, Nagaland",Truck,2021-07-09,Nagaland,2021
+Pavani Seshadri,30,Pedestrian Accident,Dead,"Vasco da Gama, Goa",Pedestrian,2021-07-10,Goa,2021
+Yatan Issac,56,Intersection Collision,Alive,"Leh, Ladakh",Pedestrian,2021-07-10,Ladakh,2021
+Megha Raghavan,54,Vehicle-Pedestrian Collision,Alive,"Udaipur, Rajasthan",Bus,2021-07-11,Rajasthan,2021
+Upadhriti Purohit,46,Head-on Collision,Alive,"Kurnool, Andhra Pradesh",Truck,2021-07-16,Andhra Pradesh,2021
+Forum Grewal,33,Rollover,Alive,"Nashik, Maharashtra",Bus,2021-07-16,Maharashtra,2021
+Manthan Hayre,32,Rollover,Alive,"Gurugram, Haryana",Van,2021-07-22,Haryana,2021
+Hredhaan Gola,70,Hit and Run,Alive,"Shillong, Meghalaya",Scooter,2021-07-22,Meghalaya,2021
+Reva Jayaraman,39,Rollover,Dead,"Roorkee, Uttarakhand",Motorcycle,2021-07-22,Uttarakhand,2021
+Sathvik Bhatnagar,69,Multi-vehicle Collision,Alive,"Daman, Dadra and Nagar Haveli and Daman and Diu",Truck,2021-07-23,Dadra and Nagar Haveli and Daman and Diu,2021
+Niharika Acharya,49,Hit and Run,Dead,"Haridwar, Uttarakhand",Bicycle,2021-07-25,Uttarakhand,2021
+Nidra Bali,41,Intersection Collision,Alive,"Agartala, Tripura",SUV,2021-07-26,Tripura,2021
+Farhan Raval,79,Multi-vehicle Collision,Alive,"Dibrugarh, Assam",Motorcycle,2021-07-27,Assam,2021
+Ansh Prabhu,26,Head-on Collision,Alive,"Shimla, Himachal Pradesh",Truck,2021-07-31,Himachal Pradesh,2021
+Hemang Kari,44,Multi-vehicle Collision,Dead,"Jalandhar, Punjab",Scooter,2021-08-04,Punjab,2021
+Oni Chokshi,66,Rollover,Alive,"Jodhpur, Rajasthan",Car,2021-08-08,Rajasthan,2021
+Warinder Chana,36,Side-impact Collision,Alive,"Agartala, Tripura",Car,2021-08-15,Tripura,2021
+Ekaraj Jaggi,76,Intersection Collision,Alive,"Visakhapatnam, Andhra Pradesh",Bicycle,2021-08-16,Andhra Pradesh,2021
+Unni Modi,19,Side-impact Collision,Alive,"Rajkot, Gujarat",Scooter,2021-08-18,Gujarat,2021
+Rehaan Sodhi,31,Side-impact Collision,Alive,"Dharamshala, Himachal Pradesh",Pedestrian,2021-08-18,Himachal Pradesh,2021
+Zarna Patil,29,Rollover,Alive,"Jamshedpur, Jharkhand",Bus,2021-08-18,Jharkhand,2021
+Zehaan Keer,74,Hit and Run,Dead,"Agatti, Lakshadweep",Truck,2021-08-20,Lakshadweep,2021
+Ranveer Sodhi,63,Pedestrian Accident,Alive,"Sambalpur, Odisha",Motorcycle,2021-08-20,Odisha,2021
+Sara Chowdhury,67,Intersection Collision,Alive,"Bilaspur, Chhattisgarh",SUV,2021-08-22,Chhattisgarh,2021
+Pooja Rau,21,Side-impact Collision,Dead,"Diglipur, Andaman and Nicobar Islands",Scooter,2021-08-26,Andaman and Nicobar Islands,2021
+Vasatika Chatterjee,30,Head-on Collision,Dead,"Kullu, Himachal Pradesh",Car,2021-08-26,Himachal Pradesh,2021
+Gaurika Oza,47,Hit and Run,Alive,"Roorkee, Uttarakhand",Bus,2021-08-30,Uttarakhand,2021
+Aarush Pall,53,Hit and Run,Alive,"Guwahati, Assam",Car,2021-08-31,Assam,2021
+Ikbal Sharma,31,Head-on Collision,Dead,"Chandigarh, Chandigarh",Scooter,2021-09-02,Chandigarh,2021
+Warhi Magar,60,Multi-vehicle Collision,Dead,"Gurugram, Haryana",SUV,2021-09-04,Haryana,2021
+Bhavika Dhawan,75,Rear-end Collision,Alive,"Shillong, Meghalaya",Pedestrian,2021-09-06,Meghalaya,2021
+Christopher Gokhale,54,Intersection Collision,Alive,"Dhanbad, Jharkhand",Auto-rickshaw,2021-09-07,Jharkhand,2021
+Anirudh Wadhwa,41,Vehicle-Pedestrian Collision,Dead,"Vadodara, Gujarat",Motorcycle,2021-09-11,Gujarat,2021
+Udarsh Sur,20,Rear-end Collision,Alive,"Panipat, Haryana",Scooter,2021-09-11,Haryana,2021
+Jason Gopal,66,Pedestrian Accident,Alive,"Kullu, Himachal Pradesh",Scooter,2021-09-11,Himachal Pradesh,2021
+Anay Mittal,26,Side-impact Collision,Alive,"Bilaspur, Chhattisgarh",Motorcycle,2021-09-14,Chhattisgarh,2021
+Yoshita Balakrishnan,60,Single-vehicle Crash,Alive,"Bhopal, Madhya Pradesh",Motorcycle,2021-09-15,Madhya Pradesh,2021
+Champak Bhavsar,33,Side-impact Collision,Alive,"Sambalpur, Odisha",Pedestrian,2021-09-15,Odisha,2021
+Ubika Bhandari,32,Multi-vehicle Collision,Alive,"Hubballi, Karnataka",Pedestrian,2021-09-19,Karnataka,2021
+Lajita Kothari,22,Intersection Collision,Alive,"Gwalior, Madhya Pradesh",Van,2021-09-19,Madhya Pradesh,2021
+Nakul Kumar,25,Single-vehicle Crash,Alive,"Nongpoh, Meghalaya",Motorcycle,2021-09-19,Meghalaya,2021
+Yamini Pau,34,Side-impact Collision,Dead,"Naharlagun, Arunachal Pradesh",Scooter,2021-09-22,Arunachal Pradesh,2021
+Sneha Kamdar,43,Head-on Collision,Alive,"Hyderabad, Telangana",Bicycle,2021-09-26,Telangana,2021
+Imaran Kurian,25,Rollover,Alive,"Nagpur, Maharashtra",Truck,2021-09-30,Maharashtra,2021
+Pranav Natt,41,Side-impact Collision,Alive,"Kohima, Nagaland",Bicycle,2021-09-30,Nagaland,2021
+Robert Dhillon,49,Multi-vehicle Collision,Alive,"Karimnagar, Telangana",Bicycle,2021-10-05,Telangana,2021
+Urvashi Grewal,33,Intersection Collision,Alive,"Port Blair, Andaman and Nicobar Islands",Bus,2021-10-09,Andaman and Nicobar Islands,2021
+Aadhya Hans,70,Head-on Collision,Alive,"Nongpoh, Meghalaya",Motorcycle,2021-10-13,Meghalaya,2021
+Bhanumati Pandit,60,Hit and Run,Alive,"Port Blair, Andaman and Nicobar Islands",Bus,2021-10-14,Andaman and Nicobar Islands,2021
+Gopal Dhawan,23,Single-vehicle Crash,Alive,"Ahmedabad, Gujarat",Van,2021-10-15,Gujarat,2021
+Forum Ramachandran,48,Vehicle-Pedestrian Collision,Alive,"Bilaspur, Chhattisgarh",Auto-rickshaw,2021-10-18,Chhattisgarh,2021
+Rayaan Pal,69,Head-on Collision,Alive,"Pasighat, Arunachal Pradesh",Motorcycle,2021-10-22,Arunachal Pradesh,2021
+Mohini Misra,59,Rollover,Alive,"Rajkot, Gujarat",SUV,2021-10-23,Gujarat,2021
+Ria Pal,70,Hit and Run,Dead,"Lunglei, Mizoram",Scooter,2021-10-24,Mizoram,2021
+Vivaan Yohannan,56,Intersection Collision,Alive,"Dharmanagar, Tripura",Van,2021-10-27,Tripura,2021
+Aditya Mammen,28,Rollover,Alive,"Lucknow, Uttar Pradesh",Motorcycle,2021-10-28,Uttar Pradesh,2021
+Unnati Muni,78,Hit and Run,Alive,"Hisar, Haryana",Bicycle,2021-10-29,Haryana,2021
+Jeevika Ganesan,24,Side-impact Collision,Alive,"Mysuru, Karnataka",Car,2021-11-02,Karnataka,2021
+Balveer Khalsa,24,Pedestrian Accident,Dead,"Bengaluru, Karnataka",Motorcycle,2021-11-06,Karnataka,2021
+Yauvani Sekhon,36,Pedestrian Accident,Alive,"Coimbatore, Tamil Nadu",Van,2021-11-06,Tamil Nadu,2021
+Leena Nagar,76,Pedestrian Accident,Alive,"Diglipur, Andaman and Nicobar Islands",Scooter,2021-11-09,Andaman and Nicobar Islands,2021
+Krish Bhasin,45,Hit and Run,Alive,"Gangtok, Sikkim",Auto-rickshaw,2021-11-09,Sikkim,2021
+Chatresh Roy,24,Intersection Collision,Alive,"Panipat, Haryana",Bicycle,2021-11-10,Haryana,2021
+Vasudha Bakshi,30,Vehicle-Pedestrian Collision,Alive,"Gurugram, Haryana",Car,2021-11-10,Haryana,2021
+Nitesh Varty,40,Head-on Collision,Alive,"Udaipur, Tripura",Car,2021-11-10,Tripura,2021
+Mitesh Banerjee,32,Multi-vehicle Collision,Alive,"Diglipur, Andaman and Nicobar Islands",SUV,2021-11-11,Andaman and Nicobar Islands,2021
+Chaitanya Kunda,73,Single-vehicle Crash,Alive,"Rohini, Delhi",Auto-rickshaw,2021-11-11,Delhi,2021
+Ikshita Kothari,57,Intersection Collision,Alive,"Solan, Himachal Pradesh",Scooter,2021-11-11,Himachal Pradesh,2021
+Kiaan Dave,59,Multi-vehicle Collision,Alive,"Diglipur, Andaman and Nicobar Islands",Van,2021-11-12,Andaman and Nicobar Islands,2021
+Kai Mukherjee,72,Rollover,Alive,"Jodhpur, Rajasthan",Scooter,2021-11-17,Rajasthan,2021
+Irya Samra,33,Hit and Run,Alive,"Vijayawada, Andhra Pradesh",Auto-rickshaw,2021-11-20,Andhra Pradesh,2021
+Zaitra Lad,71,Intersection Collision,Alive,"Jodhpur, Rajasthan",Bus,2021-11-20,Rajasthan,2021
+Gaurang Saxena,39,Head-on Collision,Alive,"Chandigarh, Chandigarh",Car,2021-11-21,Chandigarh,2021
+Oeshi Munshi,76,Rollover,Dead,"Diglipur, Andaman and Nicobar Islands",Car,2021-11-22,Andaman and Nicobar Islands,2021
+Kevin Das,62,Intersection Collision,Dead,"Bengaluru, Karnataka",Auto-rickshaw,2021-11-23,Karnataka,2021
+Amruta Tata,19,Intersection Collision,Alive,"Prayagraj, Uttar Pradesh",Motorcycle,2021-11-23,Uttar Pradesh,2021
+Banjeet Hayer,62,Single-vehicle Crash,Dead,"Ahmedabad, Gujarat",Bus,2021-11-25,Gujarat,2021
+Leena Dhar,46,Vehicle-Pedestrian Collision,Alive,"Dimapur, Nagaland",SUV,2021-11-26,Nagaland,2021
+Naveen Vora,58,Side-impact Collision,Alive,"New Delhi, Delhi",Pedestrian,2021-11-27,Delhi,2021
+Robert Bhatti,72,Rollover,Alive,"Dharamshala, Himachal Pradesh",Motorcycle,2021-11-28,Himachal Pradesh,2021
+Zarna Menon,18,Vehicle-Pedestrian Collision,Dead,"Thoubal, Manipur",Auto-rickshaw,2021-11-29,Manipur,2021
+Eta Agate,65,Single-vehicle Crash,Alive,"Gaya, Bihar",Scooter,2021-11-30,Bihar,2021
+Gavin Maharaj,34,Pedestrian Accident,Alive,"Bokaro, Jharkhand",Truck,2021-11-30,Jharkhand,2021
+Keya Singh,36,Side-impact Collision,Alive,"Jamshedpur, Jharkhand",SUV,2021-11-30,Jharkhand,2021
+Ikshita Handa,61,Single-vehicle Crash,Alive,"Mangaluru, Karnataka",SUV,2021-12-01,Karnataka,2021
+Ria Mannan,50,Hit and Run,Alive,"Gwalior, Madhya Pradesh",Truck,2021-12-01,Madhya Pradesh,2021
+Bishakha Raja,74,Side-impact Collision,Alive,"Warangal, Telangana",Car,2021-12-01,Telangana,2021
+Yash Peri,57,Single-vehicle Crash,Alive,"Pasighat, Arunachal Pradesh",Truck,2021-12-10,Arunachal Pradesh,2021
+Anvi Tandon,62,Rollover,Alive,"Port Blair, Andaman and Nicobar Islands",Truck,2021-12-13,Andaman and Nicobar Islands,2021
+Falak Mann,65,Multi-vehicle Collision,Dead,"Panaji, Goa",Auto-rickshaw,2021-12-14,Goa,2021
+Parth Sachdev,65,Pedestrian Accident,Alive,"Gwalior, Madhya Pradesh",Bicycle,2021-12-15,Madhya Pradesh,2021
+Shravya Rege,51,Pedestrian Accident,Alive,"Guntur, Andhra Pradesh",SUV,2021-12-17,Andhra Pradesh,2021
+Aarna Hegde,50,Rear-end Collision,Alive,"Surat, Gujarat",Auto-rickshaw,2021-12-22,Gujarat,2021
+Veer Narang,26,Multi-vehicle Collision,Alive,"Silchar, Assam",SUV,2021-12-24,Assam,2021
+Urvi Solanki,53,Vehicle-Pedestrian Collision,Alive,"Dwarka, Delhi",Auto-rickshaw,2021-12-26,Delhi,2021
+Ojasvi Johal,43,Side-impact Collision,Alive,"Kohima, Nagaland",Bus,2021-12-29,Nagaland,2021
+Yamini Goda,58,Rear-end Collision,Dead,"Karaikal, Puducherry",Pedestrian,2021-12-29,Puducherry,2021
+Vamakshi Dash,30,Vehicle-Pedestrian Collision,Alive,"Roorkee, Uttarakhand",Auto-rickshaw,2021-12-29,Uttarakhand,2021
+Anvi Jha,42,Head-on Collision,Dead,"Thoubal, Manipur",Bus,2021-12-30,Manipur,2021
+Harita Banerjee,53,Hit and Run,Alive,"Chennai, Tamil Nadu",Motorcycle,2022-01-01,Tamil Nadu,2022
+Aashi Madan,66,Single-vehicle Crash,Alive,"Kurnool, Andhra Pradesh",Motorcycle,2022-01-03,Andhra Pradesh,2022
+Falan Khatri,21,Single-vehicle Crash,Alive,"Namchi, Sikkim",Bus,2022-01-04,Sikkim,2022
+Utkarsh Sami,26,Multi-vehicle Collision,Alive,"Chandigarh, Chandigarh",Pedestrian,2022-01-10,Chandigarh,2022
+Nidra Pal,56,Multi-vehicle Collision,Dead,"Guwahati, Assam",Bicycle,2022-01-15,Assam,2022
+Upasna Sahni,18,Rollover,Alive,"Daman, Dadra and Nagar Haveli and Daman and Diu",Pedestrian,2022-01-16,Dadra and Nagar Haveli and Daman and Diu,2022
+Peter Bera,68,Side-impact Collision,Alive,"Mokokchung, Nagaland",Motorcycle,2022-01-16,Nagaland,2022
+Jeet Raja,71,Pedestrian Accident,Alive,"Puducherry, Puducherry",SUV,2022-01-18,Puducherry,2022
+Upadhriti Gaba,53,Head-on Collision,Alive,"Gangtok, Sikkim",Bicycle,2022-01-18,Sikkim,2022
+Krishna Ray,19,Rear-end Collision,Alive,"Nashik, Maharashtra",Pedestrian,2022-01-19,Maharashtra,2022
+Gauri Sen,55,Head-on Collision,Dead,"Panipat, Haryana",SUV,2022-01-23,Haryana,2022
+Veer Chauhan,34,Side-impact Collision,Alive,"Imphal, Manipur",Van,2022-01-23,Manipur,2022
+Aarnav Murty,25,Vehicle-Pedestrian Collision,Dead,"Chandigarh, Chandigarh",Van,2022-01-29,Chandigarh,2022
+Dakshesh Sagar,72,Rear-end Collision,Alive,"Guwahati, Assam",Car,2022-01-30,Assam,2022
+Atharv Mammen,74,Intersection Collision,Dead,"Naharlagun, Arunachal Pradesh",Auto-rickshaw,2022-02-01,Arunachal Pradesh,2022
+Tripti Mand,57,Vehicle-Pedestrian Collision,Dead,"Raipur, Chhattisgarh",Scooter,2022-02-01,Chhattisgarh,2022
+Yamini Swaminathan,59,Rear-end Collision,Alive,"Lunglei, Mizoram",Truck,2022-02-01,Mizoram,2022
+Eiravati Chand,60,Intersection Collision,Alive,"Agatti, Lakshadweep",Car,2022-02-02,Lakshadweep,2022
+Ekiya Luthra,57,Intersection Collision,Alive,"Tura, Meghalaya",SUV,2022-02-06,Meghalaya,2022
+Vrishti Wable,47,Hit and Run,Alive,"Gaya, Bihar",Van,2022-02-08,Bihar,2022
+Anmol Kar,21,Hit and Run,Dead,"Kargil, Ladakh",Bicycle,2022-02-11,Ladakh,2022
+Ishanvi Kalita,29,Vehicle-Pedestrian Collision,Alive,"Bengaluru, Karnataka",Bus,2022-02-12,Karnataka,2022
+Hamsini Magar,44,Head-on Collision,Alive,"Daman, Dadra and Nagar Haveli and Daman and Diu",Pedestrian,2022-02-14,Dadra and Nagar Haveli and Daman and Diu,2022
+Faraj Choudhry,68,Rear-end Collision,Alive,"Vadodara, Gujarat",Truck,2022-02-18,Gujarat,2022
+Andrew Dugar,44,Rear-end Collision,Alive,"Tirupati, Andhra Pradesh",Bicycle,2022-02-21,Andhra Pradesh,2022
+Veda Hans,34,Single-vehicle Crash,Alive,"Sambalpur, Odisha",Scooter,2022-02-23,Odisha,2022
+Anirudh Patla,70,Vehicle-Pedestrian Collision,Alive,"Agatti, Lakshadweep",Auto-rickshaw,2022-02-25,Lakshadweep,2022
+Dhriti Dhillon,76,Side-impact Collision,Alive,"Patiala, Punjab",Motorcycle,2022-02-26,Punjab,2022
+Praneel Merchant,68,Multi-vehicle Collision,Alive,"Darbhanga, Bihar",Scooter,2022-02-27,Bihar,2022
+Odika Sankaran,35,Multi-vehicle Collision,Alive,"Bhilai, Chhattisgarh",Van,2022-02-27,Chhattisgarh,2022
+Anirudh Pandit,20,Intersection Collision,Alive,"Itanagar, Arunachal Pradesh",Car,2022-02-28,Arunachal Pradesh,2022
+Janani Gera,75,Head-on Collision,Alive,"Dhanbad, Jharkhand",Truck,2022-02-28,Jharkhand,2022
+Saumya Dhar,33,Pedestrian Accident,Alive,"Kurnool, Andhra Pradesh",Van,2022-03-01,Andhra Pradesh,2022
+Kiaan Contractor,38,Pedestrian Accident,Dead,"Kailashahar, Tripura",Motorcycle,2022-03-01,Tripura,2022
+Jacob Palla,29,Hit and Run,Alive,"Faridabad, Haryana",SUV,2022-03-03,Haryana,2022
+Tanmayi Pillay,18,Multi-vehicle Collision,Alive,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",SUV,2022-03-05,Dadra and Nagar Haveli and Daman and Diu,2022
+Hamsini Thakkar,61,Vehicle-Pedestrian Collision,Alive,"Dimapur, Nagaland",Pedestrian,2022-03-06,Nagaland,2022
+Maanav Jain,52,Pedestrian Accident,Alive,"Daman, Dadra and Nagar Haveli and Daman and Diu",Truck,2022-03-07,Dadra and Nagar Haveli and Daman and Diu,2022
+Amol Bedi,61,Side-impact Collision,Alive,"Surat, Gujarat",Pedestrian,2022-03-09,Gujarat,2022
+Raksha Bora,62,Head-on Collision,Alive,"Muzaffarpur, Bihar",Bicycle,2022-03-11,Bihar,2022
+Janaki Mann,79,Multi-vehicle Collision,Dead,"Bokaro, Jharkhand",Van,2022-03-14,Jharkhand,2022
+Gopal Pradhan,39,Intersection Collision,Alive,"Thoubal, Manipur",Scooter,2022-03-19,Manipur,2022
+Ekapad Bhardwaj,34,Pedestrian Accident,Alive,"Dharmanagar, Tripura",Van,2022-03-22,Tripura,2022
+Chavvi Gill,27,Hit and Run,Alive,"Belagavi, Karnataka",Auto-rickshaw,2022-03-24,Karnataka,2022
+Jatin Samra,20,Intersection Collision,Alive,"Tezpur, Assam",Auto-rickshaw,2022-03-26,Assam,2022
+Bhavani Ranganathan,60,Side-impact Collision,Alive,"Gyalshing, Sikkim",Motorcycle,2022-03-27,Sikkim,2022
+Victor Halder,57,Multi-vehicle Collision,Alive,"Chandigarh, Chandigarh",Bicycle,2022-03-30,Chandigarh,2022
+Dalaja Nath,23,Vehicle-Pedestrian Collision,Dead,"Margao, Goa",Motorcycle,2022-03-30,Goa,2022
+Eiravati Ratta,23,Intersection Collision,Dead,"Jorhat, Assam",Bicycle,2022-04-02,Assam,2022
+Lavanya Gala,47,Head-on Collision,Alive,"Churachandpur, Manipur",Motorcycle,2022-04-03,Manipur,2022
+Sudiksha Jha,45,Rollover,Dead,"Jamshedpur, Jharkhand",Motorcycle,2022-04-06,Jharkhand,2022
+Bimala Contractor,31,Side-impact Collision,Dead,"Khammam, Telangana",Van,2022-04-06,Telangana,2022
+Anusha Bala,39,Multi-vehicle Collision,Alive,"Rishikesh, Uttarakhand",Auto-rickshaw,2022-04-06,Uttarakhand,2022
+Tristan Banerjee,62,Head-on Collision,Alive,"Patna, Bihar",Van,2022-04-07,Bihar,2022
+Patrick Sama,49,Hit and Run,Alive,"Kohima, Nagaland",Car,2022-04-08,Nagaland,2022
+Bhavya Sunder,79,Rollover,Alive,"Bokaro, Jharkhand",Motorcycle,2022-04-10,Jharkhand,2022
+Udant Swaminathan,67,Vehicle-Pedestrian Collision,Alive,"Kochi, Kerala",Auto-rickshaw,2022-04-14,Kerala,2022
+Luke Ramaswamy,20,Single-vehicle Crash,Alive,"Guwahati, Assam",Motorcycle,2022-04-15,Assam,2022
+Anamika Dua,43,Rollover,Alive,"Karol Bagh, Delhi",Van,2022-04-23,Delhi,2022
+Janaki Tella,34,Hit and Run,Dead,"Jalandhar, Punjab",Pedestrian,2022-04-24,Punjab,2022
+Max Pal,65,Vehicle-Pedestrian Collision,Alive,"Rishikesh, Uttarakhand",Scooter,2022-04-25,Uttarakhand,2022
+Timothy Narang,22,Rear-end Collision,Alive,"Kavaratti, Lakshadweep",Scooter,2022-04-26,Lakshadweep,2022
+Yachana Rout,53,Multi-vehicle Collision,Alive,"Chhatrapati Sambhajinagar, Maharashtra",Auto-rickshaw,2022-04-26,Maharashtra,2022
+Devika Dhawan,75,Intersection Collision,Dead,"Ajmer, Rajasthan",Auto-rickshaw,2022-04-27,Rajasthan,2022
+Omkaar Sagar,52,Rollover,Dead,"Dehradun, Uttarakhand",Bicycle,2022-04-27,Uttarakhand,2022
+Fariq Nagi,42,Pedestrian Accident,Alive,"Jaipur, Rajasthan",SUV,2022-04-28,Rajasthan,2022
+Watika Ramakrishnan,77,Vehicle-Pedestrian Collision,Dead,"Roorkee, Uttarakhand",Car,2022-04-29,Uttarakhand,2022
+Karan Shroff,32,Rear-end Collision,Dead,"Bhubaneswar, Odisha",SUV,2022-05-01,Odisha,2022
+Patrick Arora,53,Rollover,Alive,"Darbhanga, Bihar",Truck,2022-05-04,Bihar,2022
+Wridesh Karpe,42,Hit and Run,Alive,"Churachandpur, Manipur",Truck,2022-05-05,Manipur,2022
+Isaac Viswanathan,63,Side-impact Collision,Alive,"Kota, Rajasthan",Auto-rickshaw,2022-05-05,Rajasthan,2022
+Vedant Gokhale,64,Multi-vehicle Collision,Dead,"Durg, Chhattisgarh",SUV,2022-05-12,Chhattisgarh,2022
+Amol Chauhan,55,Intersection Collision,Alive,"Naharlagun, Arunachal Pradesh",Truck,2022-05-13,Arunachal Pradesh,2022
+Rushil Varma,65,Pedestrian Accident,Alive,"Karaikal, Puducherry",Car,2022-05-17,Puducherry,2022
+Lipika Batta,24,Vehicle-Pedestrian Collision,Alive,"Imphal, Manipur",Scooter,2022-05-22,Manipur,2022
+Shaurya Rajan,61,Vehicle-Pedestrian Collision,Alive,"Dimapur, Nagaland",SUV,2022-05-24,Nagaland,2022
+Vritti Shetty,68,Head-on Collision,Alive,"Lucknow, Uttar Pradesh",Truck,2022-05-28,Uttar Pradesh,2022
+Arya Narang,52,Single-vehicle Crash,Alive,"Guntur, Andhra Pradesh",Motorcycle,2022-05-31,Andhra Pradesh,2022
+Vihaan Keer,26,Pedestrian Accident,Alive,"Mandi, Himachal Pradesh",Bus,2022-05-31,Himachal Pradesh,2022
+Orinder Borra,25,Rear-end Collision,Alive,"Imphal, Manipur",Van,2022-06-01,Manipur,2022
+Jhalak Sehgal,68,Single-vehicle Crash,Alive,"Ajmer, Rajasthan",Bus,2022-06-01,Rajasthan,2022
+Nitara Naik,61,Head-on Collision,Alive,"Chandigarh, Chandigarh",Van,2022-06-02,Chandigarh,2022
+Atharv Yogi,68,Vehicle-Pedestrian Collision,Alive,"Khammam, Telangana",Auto-rickshaw,2022-06-05,Telangana,2022
+Wriddhish Dara,22,Pedestrian Accident,Alive,"Lunglei, Mizoram",Bus,2022-06-07,Mizoram,2022
+Pranav Aurora,41,Vehicle-Pedestrian Collision,Alive,"Imphal, Manipur",Pedestrian,2022-06-08,Manipur,2022
+Urishilla Hayre,62,Rollover,Alive,"Ujjain, Madhya Pradesh",Bicycle,2022-06-10,Madhya Pradesh,2022
+Gopal Mishra,19,Head-on Collision,Alive,"Amritsar, Punjab",Car,2022-06-11,Punjab,2022
+Baghyawati Wadhwa,52,Pedestrian Accident,Alive,"Karol Bagh, Delhi",SUV,2022-06-12,Delhi,2022
+Amrita Nagi,23,Hit and Run,Alive,"Thoubal, Manipur",Scooter,2022-06-16,Manipur,2022
+Ekani Bath,50,Multi-vehicle Collision,Alive,"Kanpur, Uttar Pradesh",Truck,2022-06-18,Uttar Pradesh,2022
+Kala Bajwa,73,Rear-end Collision,Alive,"Indore, Madhya Pradesh",Motorcycle,2022-06-20,Madhya Pradesh,2022
+Utkarsh Lad,61,Rollover,Alive,"Agatti, Lakshadweep",Truck,2022-06-21,Lakshadweep,2022
+Kavya Chauhan,55,Head-on Collision,Alive,"Silchar, Assam",Truck,2022-06-22,Assam,2022
+Isha Date,20,Rear-end Collision,Alive,"Vasco da Gama, Goa",Van,2022-06-23,Goa,2022
+Baghyawati Korpal,25,Pedestrian Accident,Alive,"Madurai, Tamil Nadu",Motorcycle,2022-06-24,Tamil Nadu,2022
+Chatresh Nagar,41,Hit and Run,Alive,"Surat, Gujarat",Van,2022-06-25,Gujarat,2022
+Ekta Cheema,38,Rear-end Collision,Alive,"Kohima, Nagaland",Auto-rickshaw,2022-06-29,Nagaland,2022
+Oscar Badal,34,Rear-end Collision,Alive,"Panaji, Goa",Bicycle,2022-07-01,Goa,2022
+David Savant,43,Single-vehicle Crash,Alive,"Dharmanagar, Tripura",SUV,2022-07-02,Tripura,2022
+Baljiwan Dubey,28,Side-impact Collision,Alive,"Nizamabad, Telangana",Pedestrian,2022-07-09,Telangana,2022
+Harinakshi Devi,41,Rear-end Collision,Alive,"Yanam, Puducherry",SUV,2022-07-12,Puducherry,2022
+Wahab Tata,64,Hit and Run,Alive,"Jalandhar, Punjab",Bus,2022-07-14,Punjab,2022
+Kashvi Nazareth,58,Rollover,Alive,"Dhanbad, Jharkhand",Bus,2022-07-15,Jharkhand,2022
+Mahika Raja,46,Intersection Collision,Alive,"Dwarka, Delhi",Car,2022-07-16,Delhi,2022
+Ekani Dara,75,Head-on Collision,Alive,"Thoubal, Manipur",Pedestrian,2022-07-17,Manipur,2022
+Mitesh Sampath,28,Rollover,Alive,"Thoubal, Manipur",Car,2022-07-19,Manipur,2022
+Tanmayi Pradhan,64,Head-on Collision,Alive,"Bhagalpur, Bihar",Motorcycle,2022-07-25,Bihar,2022
+Nachiket Ramanathan,63,Side-impact Collision,Alive,"Baramulla, Jammu and Kashmir",Auto-rickshaw,2022-07-25,Jammu and Kashmir,2022
+Ranbir Rai,77,Rollover,Alive,"Roorkee, Uttarakhand",Van,2022-07-31,Uttarakhand,2022
+Chavvi Gade,65,Head-on Collision,Alive,"Rishikesh, Uttarakhand",Car,2022-08-02,Uttarakhand,2022
+Bishakha Mukherjee,18,Pedestrian Accident,Alive,"Pune, Maharashtra",Bus,2022-08-04,Maharashtra,2022
+Warhi Walia,23,Hit and Run,Alive,"Kota, Rajasthan",Bicycle,2022-08-04,Rajasthan,2022
+Dhruv Kibe,33,Head-on Collision,Dead,"Dimapur, Nagaland",Truck,2022-08-06,Nagaland,2022
+Avni Salvi,34,Rear-end Collision,Alive,"Mandi, Himachal Pradesh",Bus,2022-08-07,Himachal Pradesh,2022
+Irya Doshi,47,Vehicle-Pedestrian Collision,Dead,"Kanpur, Uttar Pradesh",Van,2022-08-09,Uttar Pradesh,2022
+Onkar Wadhwa,56,Head-on Collision,Alive,"Cuttack, Odisha",Truck,2022-08-10,Odisha,2022
+Samarth Kakar,21,Single-vehicle Crash,Alive,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",Bus,2022-08-11,Dadra and Nagar Haveli and Daman and Diu,2022
+Damini Sethi,30,Hit and Run,Dead,"Jammu, Jammu and Kashmir",Auto-rickshaw,2022-08-13,Jammu and Kashmir,2022
+Krishna Varty,41,Side-impact Collision,Alive,"Bilaspur, Chhattisgarh",Motorcycle,2022-08-22,Chhattisgarh,2022
+Harshil Ray,64,Rollover,Dead,"Pune, Maharashtra",Bus,2022-08-24,Maharashtra,2022
+Krishna Samra,42,Single-vehicle Crash,Alive,"Port Blair, Andaman and Nicobar Islands",Van,2022-08-26,Andaman and Nicobar Islands,2022
+Zaid Goda,46,Rear-end Collision,Alive,"Chandigarh, Chandigarh",Pedestrian,2022-08-27,Chandigarh,2022
+Yashoda Shroff,50,Side-impact Collision,Alive,"Shimla, Himachal Pradesh",Pedestrian,2022-08-28,Himachal Pradesh,2022
+Jai Bir,50,Side-impact Collision,Alive,"Gangtok, Sikkim",Bus,2022-08-28,Sikkim,2022
+Gaurika Badami,75,Intersection Collision,Alive,"Aizawl, Mizoram",Van,2022-08-30,Mizoram,2022
+Rachit Walia,29,Hit and Run,Alive,"Puri, Odisha",Bicycle,2022-09-01,Odisha,2022
+Raghav Dyal,72,Rear-end Collision,Dead,"Thiruvananthapuram, Kerala",Van,2022-09-02,Kerala,2022
+Krishna Gole,25,Intersection Collision,Alive,"Bhavnagar, Gujarat",Car,2022-09-06,Gujarat,2022
+Bishakha Kannan,32,Rollover,Alive,"Nongpoh, Meghalaya",Auto-rickshaw,2022-09-06,Meghalaya,2022
+Vasudha Mandal,58,Side-impact Collision,Dead,"Tirupati, Andhra Pradesh",Truck,2022-09-09,Andhra Pradesh,2022
+Ethan Kari,55,Intersection Collision,Alive,"Chandigarh, Chandigarh",Auto-rickshaw,2022-09-13,Chandigarh,2022
+Pavani Krishnamurthy,23,Head-on Collision,Alive,"Port Blair, Andaman and Nicobar Islands",Bus,2022-09-14,Andaman and Nicobar Islands,2022
+Ranveer Mann,18,Single-vehicle Crash,Dead,"Bokaro, Jharkhand",Bicycle,2022-09-16,Jharkhand,2022
+Aayush Ravel,69,Pedestrian Accident,Alive,"Udaipur, Rajasthan",Van,2022-09-17,Rajasthan,2022
+Yauvani Goswami,64,Pedestrian Accident,Alive,"Coimbatore, Tamil Nadu",Motorcycle,2022-09-17,Tamil Nadu,2022
+Harrison Sarin,71,Hit and Run,Dead,"Kota, Rajasthan",Truck,2022-09-19,Rajasthan,2022
+Ekanta Kashyap,42,Rear-end Collision,Alive,"Thrissur, Kerala",Bicycle,2022-09-24,Kerala,2022
+Indrajit Chahal,69,Intersection Collision,Alive,"Kohima, Nagaland",SUV,2022-09-24,Nagaland,2022
+Ishanvi Golla,49,Intersection Collision,Alive,"Jodhpur, Rajasthan",Auto-rickshaw,2022-09-26,Rajasthan,2022
+Gaurika Mohan,29,Head-on Collision,Dead,"New Delhi, Delhi",Pedestrian,2022-09-27,Delhi,2022
+Ucchal Aggarwal,70,Single-vehicle Crash,Dead,"Gyalshing, Sikkim",Auto-rickshaw,2022-10-01,Sikkim,2022
+Geetika Kannan,57,Multi-vehicle Collision,Dead,"Kanpur, Uttar Pradesh",Bicycle,2022-10-02,Uttar Pradesh,2022
+Pratyush Mall,47,Vehicle-Pedestrian Collision,Dead,"Guwahati, Assam",Motorcycle,2022-10-03,Assam,2022
+Quincy Madan,62,Rear-end Collision,Alive,"Agatti, Lakshadweep",Car,2022-10-03,Lakshadweep,2022
+Jagdish Din,45,Intersection Collision,Alive,"Anantnag, Jammu and Kashmir",SUV,2022-10-05,Jammu and Kashmir,2022
+Chakradev Balan,28,Single-vehicle Crash,Alive,"Jalandhar, Punjab",Truck,2022-10-05,Punjab,2022
+Vincent Handa,25,Multi-vehicle Collision,Dead,"Udaipur, Tripura",Bus,2022-10-06,Tripura,2022
+Chatresh Patla,60,Head-on Collision,Alive,"Champhai, Mizoram",Van,2022-10-07,Mizoram,2022
+Yahvi Kala,66,Head-on Collision,Alive,"Diglipur, Andaman and Nicobar Islands",Motorcycle,2022-10-08,Andaman and Nicobar Islands,2022
+Vihaan Soman,76,Intersection Collision,Alive,"Lunglei, Mizoram",Van,2022-10-13,Mizoram,2022
+Yatan Venkataraman,77,Hit and Run,Alive,"Siliguri, West Bengal",Truck,2022-10-14,West Bengal,2022
+Rishi Banerjee,32,Rollover,Alive,"Shimla, Himachal Pradesh",SUV,2022-10-15,Himachal Pradesh,2022
+Urvi Kadakia,56,Pedestrian Accident,Alive,"Gangtok, Sikkim",Car,2022-10-19,Sikkim,2022
+Nakul Kashyap,75,Rollover,Alive,"Haridwar, Uttarakhand",SUV,2022-10-20,Uttarakhand,2022
+Ranveer Shukla,51,Multi-vehicle Collision,Alive,"Diglipur, Andaman and Nicobar Islands",Truck,2022-10-23,Andaman and Nicobar Islands,2022
+Ryan Kapur,49,Rear-end Collision,Alive,"Cuttack, Odisha",Car,2022-10-23,Odisha,2022
+Siya Sani,22,Multi-vehicle Collision,Alive,"Mokokchung, Nagaland",SUV,2022-10-26,Nagaland,2022
+Oviya Wali,40,Vehicle-Pedestrian Collision,Alive,"Baramulla, Jammu and Kashmir",Truck,2022-11-03,Jammu and Kashmir,2022
+Nandini Sahni,55,Rear-end Collision,Alive,"Leh, Ladakh",Truck,2022-11-07,Ladakh,2022
+Zayyan Mannan,54,Intersection Collision,Alive,"Kozhikode, Kerala",SUV,2022-11-11,Kerala,2022
+Jeevika Jani,34,Rollover,Alive,"Asansol, West Bengal",Bicycle,2022-11-16,West Bengal,2022
+Upkaar Rajagopalan,59,Head-on Collision,Dead,"Shimla, Himachal Pradesh",Pedestrian,2022-11-17,Himachal Pradesh,2022
+Vritti Khatri,65,Intersection Collision,Alive,"Darbhanga, Bihar",Truck,2022-11-21,Bihar,2022
+Girish Sha,18,Rear-end Collision,Alive,"Udaipur, Rajasthan",Van,2022-11-21,Rajasthan,2022
+Madhavi Merchant,69,Multi-vehicle Collision,Alive,"Kochi, Kerala",Auto-rickshaw,2022-11-22,Kerala,2022
+Anirudh Sarkar,73,Head-on Collision,Alive,"Dehradun, Uttarakhand",Pedestrian,2022-11-24,Uttarakhand,2022
+Shravya Goswami,20,Rollover,Alive,"Kargil, Ladakh",Van,2022-11-27,Ladakh,2022
+Bakhshi Kota,21,Head-on Collision,Alive,"Warangal, Telangana",Bicycle,2022-11-27,Telangana,2022
+Ekansh Soni,18,Rear-end Collision,Alive,"Gurugram, Haryana",Bicycle,2022-11-28,Haryana,2022
+Ati Srinivas,37,Head-on Collision,Alive,"Thoubal, Manipur",Van,2022-12-08,Manipur,2022
+Qushi Pant,30,Multi-vehicle Collision,Dead,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",Auto-rickshaw,2022-12-11,Dadra and Nagar Haveli and Daman and Diu,2022
+Samuel Garde,51,Single-vehicle Crash,Dead,"Dharmanagar, Tripura",Pedestrian,2022-12-12,Tripura,2022
+Isha Doshi,24,Side-impact Collision,Alive,"Rajkot, Gujarat",Truck,2022-12-15,Gujarat,2022
+Brinda Madan,53,Single-vehicle Crash,Alive,"Namchi, Sikkim",Pedestrian,2022-12-15,Sikkim,2022
+Gauri Khanna,46,Vehicle-Pedestrian Collision,Alive,"Guntur, Andhra Pradesh",Van,2022-12-16,Andhra Pradesh,2022
+Ayaan Puri,25,Intersection Collision,Alive,"Salem, Tamil Nadu",Scooter,2022-12-16,Tamil Nadu,2022
+Ishaan Soman,75,Vehicle-Pedestrian Collision,Alive,"Tirupati, Andhra Pradesh",Motorcycle,2022-12-17,Andhra Pradesh,2022
+Neha Rattan,27,Hit and Run,Alive,"Madurai, Tamil Nadu",Motorcycle,2022-12-21,Tamil Nadu,2022
+Megha Shanker,18,Hit and Run,Alive,"Kochi, Kerala",SUV,2022-12-23,Kerala,2022
+Jai Khanna,34,Pedestrian Accident,Alive,"Thoubal, Manipur",Van,2022-12-27,Manipur,2022
+Ekansh Bhasin,76,Single-vehicle Crash,Alive,"Namchi, Sikkim",SUV,2022-12-29,Sikkim,2022
+Damyanti Singh,61,Head-on Collision,Alive,"Vasco da Gama, Goa",Car,2022-12-31,Goa,2022
+Darsh Kakar,77,Hit and Run,Alive,"Thiruvananthapuram, Kerala",Scooter,2023-01-02,Kerala,2023
+Aachal Pingle,79,Hit and Run,Dead,"Leh, Ladakh",Van,2023-01-05,Ladakh,2023
+Yashasvi Shukla,68,Rear-end Collision,Alive,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",Bus,2023-01-06,Dadra and Nagar Haveli and Daman and Diu,2023
+Bhavna Mani,59,Intersection Collision,Alive,"Tura, Meghalaya",Auto-rickshaw,2023-01-08,Meghalaya,2023
+Udant Maharaj,59,Hit and Run,Alive,"Rohini, Delhi",Pedestrian,2023-01-10,Delhi,2023
+Fitan Sandhu,35,Hit and Run,Alive,"Bhubaneswar, Odisha",Truck,2023-01-17,Odisha,2023
+Darika Prabhakar,24,Pedestrian Accident,Alive,"Karol Bagh, Delhi",Truck,2023-01-20,Delhi,2023
+Leena Bhagat,58,Rollover,Alive,"Jamshedpur, Jharkhand",Pedestrian,2023-01-20,Jharkhand,2023
+Aadi Munshi,44,Vehicle-Pedestrian Collision,Alive,"Ujjain, Madhya Pradesh",Scooter,2023-01-21,Madhya Pradesh,2023
+Bhavya Divan,65,Rollover,Alive,"Gyalshing, Sikkim",Motorcycle,2023-01-25,Sikkim,2023
+Widisha Trivedi,57,Pedestrian Accident,Alive,"Haridwar, Uttarakhand",Car,2023-02-06,Uttarakhand,2023
+Lila Nayak,78,Pedestrian Accident,Alive,"Mapusa, Goa",Pedestrian,2023-02-08,Goa,2023
+Yashodhara Goda,66,Rear-end Collision,Alive,"Kohima, Nagaland",Bicycle,2023-02-09,Nagaland,2023
+Udarsh Bhalla,78,Head-on Collision,Alive,"Puducherry, Puducherry",Motorcycle,2023-02-10,Puducherry,2023
+Rehaan Tata,51,Hit and Run,Dead,"Chandigarh, Chandigarh",Van,2023-02-13,Chandigarh,2023
+Abha Mitter,74,Single-vehicle Crash,Dead,"Gangtok, Sikkim",Truck,2023-02-15,Sikkim,2023
+Lipika Agate,40,Single-vehicle Crash,Alive,"Port Blair, Andaman and Nicobar Islands",Car,2023-02-21,Andaman and Nicobar Islands,2023
+Girindra Kanda,59,Vehicle-Pedestrian Collision,Alive,"Rohini, Delhi",Motorcycle,2023-02-23,Delhi,2023
+Rushil Bhargava,73,Single-vehicle Crash,Alive,"Yanam, Puducherry",Pedestrian,2023-02-25,Puducherry,2023
+Waida Sarraf,35,Vehicle-Pedestrian Collision,Alive,"Udaipur, Tripura",Bus,2023-02-25,Tripura,2023
+Yutika Chanda,19,Pedestrian Accident,Dead,"Kochi, Kerala",Scooter,2023-02-28,Kerala,2023
+Yamini Rajan,45,Pedestrian Accident,Alive,"Bhopal, Madhya Pradesh",Van,2023-02-28,Madhya Pradesh,2023
+Abha Basak,46,Multi-vehicle Collision,Alive,"Leh, Ladakh",Motorcycle,2023-03-01,Ladakh,2023
+Tripti Kara,59,Intersection Collision,Alive,"Mumbai, Maharashtra",Bus,2023-03-02,Maharashtra,2023
+Chavvi Sabharwal,18,Side-impact Collision,Alive,"Port Blair, Andaman and Nicobar Islands",SUV,2023-03-03,Andaman and Nicobar Islands,2023
+Bahadurjit Sinha,27,Side-impact Collision,Alive,"Patna, Bihar",Scooter,2023-03-03,Bihar,2023
+Ucchal Nagar,78,Multi-vehicle Collision,Alive,"Jamshedpur, Jharkhand",Scooter,2023-03-03,Jharkhand,2023
+Charan Khalsa,35,Pedestrian Accident,Alive,"Durgapur, West Bengal",Pedestrian,2023-03-07,West Bengal,2023
+Yashawini Pall,32,Rear-end Collision,Alive,"Kolkata, West Bengal",Truck,2023-03-07,West Bengal,2023
+Benjamin Chowdhury,65,Intersection Collision,Alive,"Agartala, Tripura",Bus,2023-03-10,Tripura,2023
+Omisha Bath,42,Multi-vehicle Collision,Alive,"Mokokchung, Nagaland",Van,2023-03-11,Nagaland,2023
+Warjas Vohra,23,Single-vehicle Crash,Alive,"Bilaspur, Chhattisgarh",Motorcycle,2023-03-12,Chhattisgarh,2023
+Hardik Manda,42,Vehicle-Pedestrian Collision,Alive,"Daman, Dadra and Nagar Haveli and Daman and Diu",Scooter,2023-03-12,Dadra and Nagar Haveli and Daman and Diu,2023
+Jonathan Mani,38,Rear-end Collision,Alive,"Leh, Ladakh",Van,2023-03-14,Ladakh,2023
+Chameli Kashyap,55,Head-on Collision,Dead,"Imphal, Manipur",Auto-rickshaw,2023-03-14,Manipur,2023
+Lavanya Venkataraman,42,Hit and Run,Alive,"Imphal, Manipur",Motorcycle,2023-03-15,Manipur,2023
+Ayushman Munshi,26,Pedestrian Accident,Alive,"New Delhi, Delhi",Auto-rickshaw,2023-03-16,Delhi,2023
+Isha Prabhakar,47,Intersection Collision,Alive,"Hisar, Haryana",Truck,2023-03-17,Haryana,2023
+Anirudh Amble,67,Hit and Run,Alive,"Madurai, Tamil Nadu",Motorcycle,2023-03-23,Tamil Nadu,2023
+Shivansh Mani,54,Head-on Collision,Alive,"Kozhikode, Kerala",Truck,2023-03-24,Kerala,2023
+Alexander Swamy,68,Single-vehicle Crash,Alive,"Amritsar, Punjab",Pedestrian,2023-03-24,Punjab,2023
+Jatin Dara,75,Rollover,Alive,"Nongpoh, Meghalaya",Pedestrian,2023-03-25,Meghalaya,2023
+Jhalak Parmar,66,Rear-end Collision,Alive,"Port Blair, Andaman and Nicobar Islands",Pedestrian,2023-03-27,Andaman and Nicobar Islands,2023
+Vihaan Thaman,72,Rear-end Collision,Alive,"Korba, Chhattisgarh",Bus,2023-04-01,Chhattisgarh,2023
+Anmol Mittal,54,Side-impact Collision,Alive,"Daman, Dadra and Nagar Haveli and Daman and Diu",Motorcycle,2023-04-01,Dadra and Nagar Haveli and Daman and Diu,2023
+Neel Mukhopadhyay,21,Intersection Collision,Alive,"Kochi, Kerala",Truck,2023-04-01,Kerala,2023
+Amol Kota,48,Multi-vehicle Collision,Alive,"Nizamabad, Telangana",Bus,2023-04-02,Telangana,2023
+Timothy Khosla,54,Head-on Collision,Dead,"Champhai, Mizoram",Pedestrian,2023-04-03,Mizoram,2023
+Kritika Palla,50,Rollover,Alive,"Bokaro, Jharkhand",Scooter,2023-04-04,Jharkhand,2023
+Vasana Dave,76,Intersection Collision,Alive,"Khammam, Telangana",Truck,2023-04-07,Telangana,2023
+Owen Nagar,26,Rollover,Alive,"Solan, Himachal Pradesh",Bicycle,2023-04-08,Himachal Pradesh,2023
+Tanveer Sathe,52,Pedestrian Accident,Alive,"Khammam, Telangana",Truck,2023-04-09,Telangana,2023
+Jonathan Nayar,45,Head-on Collision,Dead,"Kavaratti, Lakshadweep",Car,2023-04-10,Lakshadweep,2023
+Gabriel Sengupta,79,Multi-vehicle Collision,Alive,"Kullu, Himachal Pradesh",Van,2023-04-12,Himachal Pradesh,2023
+Faqid Chanda,46,Rollover,Alive,"Indore, Madhya Pradesh",Bus,2023-04-12,Madhya Pradesh,2023
+Varenya Nadkarni,47,Rear-end Collision,Alive,"Diglipur, Andaman and Nicobar Islands",Truck,2023-04-15,Andaman and Nicobar Islands,2023
+Ati Bhagat,57,Rear-end Collision,Dead,"Cuttack, Odisha",Pedestrian,2023-04-15,Odisha,2023
+Kai Chad,56,Hit and Run,Alive,"Warangal, Telangana",Van,2023-04-15,Telangana,2023
+Reva Sarna,29,Hit and Run,Alive,"Kurnool, Andhra Pradesh",Bus,2023-04-16,Andhra Pradesh,2023
+Jairaj Sanghvi,51,Rollover,Alive,"Gangtok, Sikkim",Truck,2023-04-17,Sikkim,2023
+Jack Nanda,65,Rear-end Collision,Alive,"Amritsar, Punjab",Scooter,2023-04-24,Punjab,2023
+Raksha Thaman,20,Head-on Collision,Alive,"Leh, Ladakh",Auto-rickshaw,2023-04-26,Ladakh,2023
+Aarna Doctor,66,Head-on Collision,Alive,"Gyalshing, Sikkim",SUV,2023-05-03,Sikkim,2023
+Brijesh Bumb,43,Rollover,Dead,"Jammu, Jammu and Kashmir",Scooter,2023-05-04,Jammu and Kashmir,2023
+Omya Issac,68,Intersection Collision,Alive,"Kavaratti, Lakshadweep",Bicycle,2023-05-04,Lakshadweep,2023
+Girindra Ghose,39,Side-impact Collision,Alive,"Bhavnagar, Gujarat",Car,2023-05-05,Gujarat,2023
+Aishani Bhakta,66,Head-on Collision,Dead,"Kavaratti, Lakshadweep",Bicycle,2023-05-05,Lakshadweep,2023
+Nakul Sarma,53,Pedestrian Accident,Dead,"Jabalpur, Madhya Pradesh",Van,2023-05-07,Madhya Pradesh,2023
+Radha Bhat,68,Intersection Collision,Alive,"Tezpur, Assam",Motorcycle,2023-05-08,Assam,2023
+Shaurya Mistry,70,Head-on Collision,Dead,"Nizamabad, Telangana",Van,2023-05-08,Telangana,2023
+Matthew Sampath,32,Vehicle-Pedestrian Collision,Alive,"Imphal, Manipur",Truck,2023-05-12,Manipur,2023
+Lipika Chaudry,71,Single-vehicle Crash,Alive,"Imphal, Manipur",Van,2023-05-15,Manipur,2023
+Anamika Chandra,51,Rear-end Collision,Alive,"Kochi, Kerala",Bicycle,2023-05-18,Kerala,2023
+Oviya Setty,25,Hit and Run,Alive,"Daman, Dadra and Nagar Haveli and Daman and Diu",SUV,2023-05-21,Dadra and Nagar Haveli and Daman and Diu,2023
+Gautami Chad,63,Rollover,Alive,"Thoubal, Manipur",Car,2023-05-21,Manipur,2023
+Owen Yadav,52,Rear-end Collision,Alive,"Haldwani, Uttarakhand",Auto-rickshaw,2023-05-21,Uttarakhand,2023
+Darsh Borra,23,Side-impact Collision,Alive,"Dharamshala, Himachal Pradesh",Truck,2023-05-25,Himachal Pradesh,2023
+Kavya Chakraborty,80,Multi-vehicle Collision,Alive,"Srinagar, Jammu and Kashmir",Bus,2023-05-25,Jammu and Kashmir,2023
+Fitan Das,50,Intersection Collision,Dead,"Bhopal, Madhya Pradesh",Bus,2023-05-26,Madhya Pradesh,2023
+Chasmum Chand,69,Side-impact Collision,Alive,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",Truck,2023-05-29,Dadra and Nagar Haveli and Daman and Diu,2023
+Zilmil Lad,53,Rollover,Alive,"Thrissur, Kerala",SUV,2023-05-29,Kerala,2023
+Hardik Sem,62,Hit and Run,Alive,"Amritsar, Punjab",SUV,2023-05-29,Punjab,2023
+Lila Majumdar,33,Vehicle-Pedestrian Collision,Alive,"Asansol, West Bengal",Pedestrian,2023-06-02,West Bengal,2023
+Quincy Panchal,27,Intersection Collision,Alive,"Chandigarh, Chandigarh",Van,2023-06-05,Chandigarh,2023
+Sanya Bumb,44,Multi-vehicle Collision,Alive,"Puducherry, Puducherry",Motorcycle,2023-06-09,Puducherry,2023
+Zayan Khare,48,Multi-vehicle Collision,Alive,"Shimla, Himachal Pradesh",Bus,2023-06-12,Himachal Pradesh,2023
+Elijah Bose,23,Head-on Collision,Alive,"Thiruvananthapuram, Kerala",Motorcycle,2023-06-12,Kerala,2023
+Sathvik Sundaram,66,Vehicle-Pedestrian Collision,Alive,"Karimnagar, Telangana",Motorcycle,2023-06-12,Telangana,2023
+Eesha Nayar,75,Rollover,Alive,"Nashik, Maharashtra",Truck,2023-06-14,Maharashtra,2023
+Hemal Sachdev,19,Head-on Collision,Alive,"Chhatrapati Sambhajinagar, Maharashtra",Truck,2023-06-15,Maharashtra,2023
+Oni Chadha,21,Side-impact Collision,Alive,"Surat, Gujarat",Truck,2023-06-16,Gujarat,2023
+William Chaudhry,55,Intersection Collision,Alive,"Guwahati, Assam",Auto-rickshaw,2023-06-19,Assam,2023
+Omisha Divan,69,Intersection Collision,Alive,"Agra, Uttar Pradesh",Car,2023-06-19,Uttar Pradesh,2023
+Hemang Dugal,54,Rear-end Collision,Alive,"Champhai, Mizoram",Motorcycle,2023-06-20,Mizoram,2023
+Charita Mitra,35,Single-vehicle Crash,Alive,"Jabalpur, Madhya Pradesh",Van,2023-06-23,Madhya Pradesh,2023
+Abeer Panchal,44,Side-impact Collision,Alive,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",Auto-rickshaw,2023-06-24,Dadra and Nagar Haveli and Daman and Diu,2023
+Kai Goel,74,Rear-end Collision,Alive,"Aizawl, Mizoram",Bicycle,2023-06-24,Mizoram,2023
+Tamanna Sekhon,18,Side-impact Collision,Alive,"Puducherry, Puducherry",Auto-rickshaw,2023-06-27,Puducherry,2023
+Neelima Shan,29,Head-on Collision,Alive,"Kargil, Ladakh",Auto-rickshaw,2023-06-29,Ladakh,2023
+Gaurika Dhillon,80,Rollover,Alive,"Rishikesh, Uttarakhand",Pedestrian,2023-06-30,Uttarakhand,2023
+Bhanumati Tank,49,Rollover,Alive,"Rourkela, Odisha",Car,2023-07-02,Odisha,2023
+Bhanumati Nayar,48,Intersection Collision,Alive,"Shimla, Himachal Pradesh",Truck,2023-07-05,Himachal Pradesh,2023
+Sathvik Saha,55,Side-impact Collision,Alive,"Dharmanagar, Tripura",Motorcycle,2023-07-11,Tripura,2023
+Victor Dutta,40,Rear-end Collision,Alive,"Tawang, Arunachal Pradesh",Scooter,2023-07-12,Arunachal Pradesh,2023
+Hitesh Mani,47,Intersection Collision,Dead,"Mokokchung, Nagaland",Bicycle,2023-07-13,Nagaland,2023
+Prisha Oommen,66,Multi-vehicle Collision,Alive,"Port Blair, Andaman and Nicobar Islands",Truck,2023-07-14,Andaman and Nicobar Islands,2023
+Manya Thakkar,37,Side-impact Collision,Dead,"Baramulla, Jammu and Kashmir",Auto-rickshaw,2023-07-18,Jammu and Kashmir,2023
+Neha Bajaj,74,Hit and Run,Alive,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",Bicycle,2023-07-23,Dadra and Nagar Haveli and Daman and Diu,2023
+Wazir Char,80,Hit and Run,Alive,"Ujjain, Madhya Pradesh",Car,2023-07-25,Madhya Pradesh,2023
+Ryan Master,25,Vehicle-Pedestrian Collision,Alive,"Cuttack, Odisha",Truck,2023-07-25,Odisha,2023
+Dominic Natt,46,Single-vehicle Crash,Alive,"Jorhat, Assam",Truck,2023-07-26,Assam,2023
+Lohit Biswas,69,Intersection Collision,Alive,"Ambala, Haryana",Scooter,2023-07-26,Haryana,2023
+Balendra Som,52,Rollover,Dead,"Durgapur, West Bengal",Motorcycle,2023-07-26,West Bengal,2023
+Orinder Manne,62,Single-vehicle Crash,Alive,"Gaya, Bihar",Van,2023-07-27,Bihar,2023
+Oni Kaur,19,Rear-end Collision,Dead,"Silchar, Assam",Motorcycle,2023-07-30,Assam,2023
+David Raghavan,75,Side-impact Collision,Alive,"Visakhapatnam, Andhra Pradesh",Bicycle,2023-08-02,Andhra Pradesh,2023
+Forum Sinha,48,Head-on Collision,Alive,"Dhanbad, Jharkhand",Truck,2023-08-02,Jharkhand,2023
+Veda Dora,75,Intersection Collision,Alive,"Bhilai, Chhattisgarh",SUV,2023-08-04,Chhattisgarh,2023
+Ubika Sarna,51,Pedestrian Accident,Alive,"Kargil, Ladakh",Motorcycle,2023-08-04,Ladakh,2023
+Dhruv Karan,23,Vehicle-Pedestrian Collision,Alive,"Hisar, Haryana",Motorcycle,2023-08-05,Haryana,2023
+Aryan Krish,25,Multi-vehicle Collision,Alive,"Agra, Uttar Pradesh",Bus,2023-08-05,Uttar Pradesh,2023
+Chatresh Devi,19,Rollover,Alive,"Hisar, Haryana",Car,2023-08-06,Haryana,2023
+Jeremiah Cheema,29,Multi-vehicle Collision,Alive,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",Bus,2023-08-07,Dadra and Nagar Haveli and Daman and Diu,2023
+Waida Sur,55,Head-on Collision,Alive,"Karol Bagh, Delhi",Car,2023-08-08,Delhi,2023
+Wahab Narayanan,68,Single-vehicle Crash,Alive,"Churachandpur, Manipur",Truck,2023-08-10,Manipur,2023
+Unnati Jayaraman,72,Multi-vehicle Collision,Alive,"Puri, Odisha",Auto-rickshaw,2023-08-10,Odisha,2023
+Meghana Lanka,74,Pedestrian Accident,Alive,"Gangtok, Sikkim",Motorcycle,2023-08-10,Sikkim,2023
+Ucchal Anne,65,Pedestrian Accident,Alive,"Bilaspur, Chhattisgarh",Car,2023-08-18,Chhattisgarh,2023
+Ishanvi Samra,45,Intersection Collision,Dead,"Namchi, Sikkim",Van,2023-08-18,Sikkim,2023
+Harsh Palla,64,Rollover,Alive,"Shimla, Himachal Pradesh",Scooter,2023-08-20,Himachal Pradesh,2023
+Yagnesh Patla,49,Vehicle-Pedestrian Collision,Alive,"Tezpur, Assam",Car,2023-08-22,Assam,2023
+Kabir Naik,75,Side-impact Collision,Dead,"Kullu, Himachal Pradesh",Bus,2023-08-22,Himachal Pradesh,2023
+Jagrati Sibal,61,Single-vehicle Crash,Alive,"Chandigarh, Chandigarh",Van,2023-08-24,Chandigarh,2023
+Rachita Toor,28,Multi-vehicle Collision,Alive,"Gurugram, Haryana",Scooter,2023-08-25,Haryana,2023
+Krishna Mital,44,Hit and Run,Alive,"Yanam, Puducherry",Motorcycle,2023-08-25,Puducherry,2023
+Hemangini Ganesh,77,Hit and Run,Dead,"Karol Bagh, Delhi",Auto-rickshaw,2023-08-26,Delhi,2023
+Aayush Amble,48,Vehicle-Pedestrian Collision,Alive,"Kohima, Nagaland",Bicycle,2023-08-27,Nagaland,2023
+Amara Sachdeva,73,Hit and Run,Alive,"Itanagar, Arunachal Pradesh",Pedestrian,2023-08-28,Arunachal Pradesh,2023
+Robert Ahluwalia,54,Head-on Collision,Alive,"Imphal, Manipur",Bicycle,2023-08-28,Manipur,2023
+Ikshita Ganesh,78,Rear-end Collision,Dead,"Khammam, Telangana",Auto-rickshaw,2023-08-31,Telangana,2023
+Gautami Dugar,30,Vehicle-Pedestrian Collision,Alive,"Silchar, Assam",Motorcycle,2023-09-01,Assam,2023
+Ekavir Suresh,75,Rear-end Collision,Alive,"Pune, Maharashtra",Bicycle,2023-09-02,Maharashtra,2023
+Yash Bhavsar,46,Head-on Collision,Dead,"Diglipur, Andaman and Nicobar Islands",Pedestrian,2023-09-03,Andaman and Nicobar Islands,2023
+Falan Krishna,69,Pedestrian Accident,Dead,"Roorkee, Uttarakhand",Truck,2023-09-03,Uttarakhand,2023
+Unni Vig,35,Side-impact Collision,Alive,"Belagavi, Karnataka",Truck,2023-09-04,Karnataka,2023
+Wahab Kala,75,Head-on Collision,Alive,"Kochi, Kerala",Truck,2023-09-06,Kerala,2023
+Januja Wable,48,Vehicle-Pedestrian Collision,Alive,"Rajkot, Gujarat",SUV,2023-09-07,Gujarat,2023
+Nitesh Bahri,61,Head-on Collision,Alive,"Thrissur, Kerala",Scooter,2023-09-08,Kerala,2023
+Ladli Doshi,70,Intersection Collision,Dead,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",Motorcycle,2023-09-10,Dadra and Nagar Haveli and Daman and Diu,2023
+Xavier Deshpande,53,Vehicle-Pedestrian Collision,Alive,"Haldwani, Uttarakhand",Pedestrian,2023-09-10,Uttarakhand,2023
+Ucchal Chokshi,61,Rollover,Alive,"Naharlagun, Arunachal Pradesh",Pedestrian,2023-09-17,Arunachal Pradesh,2023
+Udarsh Jain,75,Rear-end Collision,Alive,"Vasco da Gama, Goa",Bicycle,2023-09-17,Goa,2023
+Guneet Rattan,30,Multi-vehicle Collision,Alive,"Kochi, Kerala",Auto-rickshaw,2023-09-18,Kerala,2023
+Faqid Ben,73,Intersection Collision,Alive,"Daman, Dadra and Nagar Haveli and Daman and Diu",Auto-rickshaw,2023-09-25,Dadra and Nagar Haveli and Daman and Diu,2023
+Liam Bumb,51,Pedestrian Accident,Alive,"Kargil, Ladakh",Scooter,2023-09-29,Ladakh,2023
+Mekhala Mangal,20,Hit and Run,Alive,"Leh, Ladakh",Car,2023-09-29,Ladakh,2023
+Wyatt Munshi,68,Hit and Run,Alive,"Raipur, Chhattisgarh",Scooter,2023-10-01,Chhattisgarh,2023
+Benjamin Rastogi,45,Rollover,Alive,"Indore, Madhya Pradesh",Truck,2023-10-01,Madhya Pradesh,2023
+Tripti Mohan,44,Rear-end Collision,Alive,"Hyderabad, Telangana",Auto-rickshaw,2023-10-01,Telangana,2023
+Maanas Sabharwal,33,Multi-vehicle Collision,Alive,"Bhavnagar, Gujarat",SUV,2023-10-02,Gujarat,2023
+Chakrika Merchant,49,Vehicle-Pedestrian Collision,Alive,"Agartala, Tripura",Car,2023-10-05,Tripura,2023
+Vedant Hayre,73,Rollover,Alive,"Surat, Gujarat",Motorcycle,2023-10-07,Gujarat,2023
+Azaan Karpe,79,Rear-end Collision,Alive,"Howrah, West Bengal",Bicycle,2023-10-08,West Bengal,2023
+Elijah Madan,74,Hit and Run,Dead,"Rajkot, Gujarat",Van,2023-10-09,Gujarat,2023
+Jalsa Saxena,75,Multi-vehicle Collision,Alive,"Panipat, Haryana",Truck,2023-10-09,Haryana,2023
+Faris D’Alia,71,Hit and Run,Alive,"Rishikesh, Uttarakhand",Van,2023-10-10,Uttarakhand,2023
+Manthan Keer,20,Vehicle-Pedestrian Collision,Alive,"Gurugram, Haryana",Van,2023-10-13,Haryana,2023
+Ayaan Puri,18,Hit and Run,Alive,"Chandigarh, Chandigarh",Bus,2023-10-16,Chandigarh,2023
+Chaitanya Sundaram,18,Single-vehicle Crash,Dead,"Diglipur, Andaman and Nicobar Islands",Van,2023-10-20,Andaman and Nicobar Islands,2023
+Aashi Bhatnagar,62,Multi-vehicle Collision,Alive,"Chandigarh, Chandigarh",Bicycle,2023-10-21,Chandigarh,2023
+Atharv Maharaj,57,Hit and Run,Alive,"Nagpur, Maharashtra",Bicycle,2023-10-22,Maharashtra,2023
+Januja Arora,34,Rear-end Collision,Dead,"Bhubaneswar, Odisha",Pedestrian,2023-10-23,Odisha,2023
+Anvi Lala,42,Pedestrian Accident,Alive,"Patna, Bihar",Van,2023-10-24,Bihar,2023
+Azaan Madan,50,Single-vehicle Crash,Alive,"Udaipur, Tripura",Auto-rickshaw,2023-10-24,Tripura,2023
+Fariq Shankar,74,Vehicle-Pedestrian Collision,Alive,"Imphal, Manipur",Bus,2023-10-25,Manipur,2023
+Sai Gole,73,Vehicle-Pedestrian Collision,Alive,"Panipat, Haryana",Van,2023-10-29,Haryana,2023
+Raagini Choudhury,20,Intersection Collision,Alive,"Kavaratti, Lakshadweep",Truck,2023-10-30,Lakshadweep,2023
+Rushil Misra,19,Hit and Run,Alive,"Indore, Madhya Pradesh",Car,2023-10-31,Madhya Pradesh,2023
+Zayan Prabhu,23,Rollover,Alive,"Rohini, Delhi",SUV,2023-11-01,Delhi,2023
+Ayushman Brahmbhatt,68,Hit and Run,Alive,"Anantnag, Jammu and Kashmir",SUV,2023-11-03,Jammu and Kashmir,2023
+Imaran Taneja,54,Multi-vehicle Collision,Dead,"Tura, Meghalaya",Van,2023-11-04,Meghalaya,2023
+Falak Rege,59,Rollover,Alive,"Kota, Rajasthan",Scooter,2023-11-04,Rajasthan,2023
+Charan Thakur,28,Multi-vehicle Collision,Alive,"Coimbatore, Tamil Nadu",Scooter,2023-11-04,Tamil Nadu,2023
+Daniel Garg,68,Side-impact Collision,Alive,"Thoubal, Manipur",Motorcycle,2023-11-05,Manipur,2023
+Geetika Balay,19,Side-impact Collision,Alive,"Darbhanga, Bihar",Motorcycle,2023-11-07,Bihar,2023
+Upkaar Palan,63,Vehicle-Pedestrian Collision,Alive,"Gwalior, Madhya Pradesh",Auto-rickshaw,2023-11-07,Madhya Pradesh,2023
+Charita Luthra,76,Multi-vehicle Collision,Alive,"Jammu, Jammu and Kashmir",Bicycle,2023-11-08,Jammu and Kashmir,2023
+Lakshmi Baria,64,Head-on Collision,Alive,"Kolkata, West Bengal",Car,2023-11-10,West Bengal,2023
+Avi Mangat,47,Multi-vehicle Collision,Alive,"Guntur, Andhra Pradesh",Scooter,2023-11-12,Andhra Pradesh,2023
+Baghyawati Dass,28,Hit and Run,Alive,"Chandigarh, Chandigarh",Auto-rickshaw,2023-11-12,Chandigarh,2023
+Netra Guha,79,Vehicle-Pedestrian Collision,Alive,"Churachandpur, Manipur",Car,2023-11-12,Manipur,2023
+Daksha Munshi,74,Head-on Collision,Dead,"Belagavi, Karnataka",Truck,2023-11-13,Karnataka,2023
+Wridesh Saran,36,Hit and Run,Alive,"Bhavnagar, Gujarat",Car,2023-11-14,Gujarat,2023
+Jai Deol,38,Pedestrian Accident,Alive,"Agra, Uttar Pradesh",Auto-rickshaw,2023-11-14,Uttar Pradesh,2023
+Nidra Sani,58,Single-vehicle Crash,Alive,"Imphal, Manipur",Motorcycle,2023-11-17,Manipur,2023
+Sai Chaudhari,65,Single-vehicle Crash,Alive,"Thrissur, Kerala",Bicycle,2023-11-18,Kerala,2023
+Anusha Rastogi,75,Side-impact Collision,Alive,"Aizawl, Mizoram",Motorcycle,2023-11-24,Mizoram,2023
+Lopa Khurana,75,Rear-end Collision,Alive,"Panaji, Goa",Motorcycle,2023-11-26,Goa,2023
+Hemani Magar,47,Rear-end Collision,Alive,"Baramulla, Jammu and Kashmir",Van,2023-11-27,Jammu and Kashmir,2023
+Chandresh Sem,66,Pedestrian Accident,Alive,"Bathinda, Punjab",Van,2023-11-27,Punjab,2023
+Chaitanya Som,37,Rollover,Alive,"Kavaratti, Lakshadweep",Auto-rickshaw,2023-11-28,Lakshadweep,2023
+Indrajit Mohanty,62,Rollover,Alive,"Kavaratti, Lakshadweep",Truck,2023-11-28,Lakshadweep,2023
+Ayush Keer,30,Pedestrian Accident,Dead,"Haldwani, Uttarakhand",Bicycle,2023-12-02,Uttarakhand,2023
+Rehaan D’Alia,63,Intersection Collision,Alive,"New Delhi, Delhi",Bus,2023-12-03,Delhi,2023
+Krish Raju,66,Intersection Collision,Alive,"Bilaspur, Chhattisgarh",SUV,2023-12-04,Chhattisgarh,2023
+Xiti Brar,41,Rollover,Alive,"Agatti, Lakshadweep",Car,2023-12-07,Lakshadweep,2023
+Nathan Zacharia,59,Head-on Collision,Alive,"Dibrugarh, Assam",Scooter,2023-12-10,Assam,2023
+Gaurika Palla,38,Vehicle-Pedestrian Collision,Alive,"Chandigarh, Chandigarh",Van,2023-12-10,Chandigarh,2023
+Jyoti Buch,67,Vehicle-Pedestrian Collision,Dead,"Rohini, Delhi",Motorcycle,2023-12-15,Delhi,2023
+Hemal Rajagopalan,30,Hit and Run,Dead,"Kavaratti, Lakshadweep",Scooter,2023-12-18,Lakshadweep,2023
+Lopa Batta,24,Vehicle-Pedestrian Collision,Alive,"Dhanbad, Jharkhand",SUV,2023-12-20,Jharkhand,2023
+Udyati Narayanan,37,Pedestrian Accident,Alive,"Chandigarh, Chandigarh",Motorcycle,2023-12-21,Chandigarh,2023
+Nachiket Dhawan,19,Rollover,Alive,"Tawang, Arunachal Pradesh",Bicycle,2023-12-23,Arunachal Pradesh,2023
+Dhriti De,73,Intersection Collision,Dead,"Karol Bagh, Delhi",Bicycle,2023-12-26,Delhi,2023
+Nakul Dhar,50,Intersection Collision,Alive,"Bengaluru, Karnataka",Pedestrian,2023-12-26,Karnataka,2023
+Amaira Nazareth,25,Multi-vehicle Collision,Alive,"Hubballi, Karnataka",Motorcycle,2023-12-26,Karnataka,2023
+Vrinda Gola,63,Single-vehicle Crash,Alive,"Ajmer, Rajasthan",Bicycle,2023-12-28,Rajasthan,2023
+Damini Kapadia,79,Vehicle-Pedestrian Collision,Dead,"Patiala, Punjab",Auto-rickshaw,2023-12-30,Punjab,2023
+Christopher Sule,63,Single-vehicle Crash,Alive,"Guntur, Andhra Pradesh",Auto-rickshaw,2024-01-02,Andhra Pradesh,2024
+Jalsa Vyas,62,Head-on Collision,Alive,"Leh, Ladakh",Motorcycle,2024-01-08,Ladakh,2024
+Elijah Hora,23,Vehicle-Pedestrian Collision,Alive,"Gaya, Bihar",Auto-rickshaw,2024-01-09,Bihar,2024
+Adya Merchant,55,Intersection Collision,Dead,"Anantnag, Jammu and Kashmir",Bus,2024-01-09,Jammu and Kashmir,2024
+Kala Dubey,75,Multi-vehicle Collision,Dead,"Jamshedpur, Jharkhand",Van,2024-01-10,Jharkhand,2024
+Aachal Sarma,35,Side-impact Collision,Alive,"Karaikal, Puducherry",Auto-rickshaw,2024-01-10,Puducherry,2024
+Chanchal Ganesan,41,Intersection Collision,Dead,"Yanam, Puducherry",Auto-rickshaw,2024-01-11,Puducherry,2024
+Jason Subramaniam,18,Hit and Run,Dead,"Gaya, Bihar",Pedestrian,2024-01-13,Bihar,2024
+Madhav Apte,72,Rear-end Collision,Alive,"Gaya, Bihar",Motorcycle,2024-01-16,Bihar,2024
+Hemani Contractor,29,Rear-end Collision,Alive,"Mokokchung, Nagaland",Scooter,2024-01-16,Nagaland,2024
+Isha Barad,40,Side-impact Collision,Alive,"Warangal, Telangana",Bus,2024-01-16,Telangana,2024
+Manbir Gopal,49,Rollover,Alive,"Kurnool, Andhra Pradesh",Car,2024-01-17,Andhra Pradesh,2024
+Balendra Lata,56,Pedestrian Accident,Alive,"Agatti, Lakshadweep",Motorcycle,2024-01-17,Lakshadweep,2024
+Leela Lala,61,Hit and Run,Dead,"Dimapur, Nagaland",Auto-rickshaw,2024-01-17,Nagaland,2024
+Yash Bandi,53,Single-vehicle Crash,Alive,"Naharlagun, Arunachal Pradesh",Pedestrian,2024-01-19,Arunachal Pradesh,2024
+Samuel Nigam,44,Single-vehicle Crash,Alive,"Kavaratti, Lakshadweep",Van,2024-01-19,Lakshadweep,2024
+Samarth Morar,24,Side-impact Collision,Alive,"Dhanbad, Jharkhand",Van,2024-01-20,Jharkhand,2024
+Wridesh Dara,74,Hit and Run,Alive,"Aizawl, Mizoram",Motorcycle,2024-01-22,Mizoram,2024
+Indrajit Narasimhan,47,Vehicle-Pedestrian Collision,Alive,"Dwarka, Delhi",Van,2024-01-26,Delhi,2024
+Yashodhara Chada,31,Side-impact Collision,Alive,"Ludhiana, Punjab",Van,2024-01-30,Punjab,2024
+Ira Lal,58,Rear-end Collision,Alive,"Diglipur, Andaman and Nicobar Islands",Pedestrian,2024-01-31,Andaman and Nicobar Islands,2024
+Nilima Om,79,Multi-vehicle Collision,Alive,"Naharlagun, Arunachal Pradesh",Bus,2024-02-01,Arunachal Pradesh,2024
+Chaitanya Rajagopalan,61,Rollover,Alive,"Gyalshing, Sikkim",Bicycle,2024-02-02,Sikkim,2024
+Alka Ahuja,74,Vehicle-Pedestrian Collision,Alive,"Hazaribagh, Jharkhand",Bicycle,2024-02-06,Jharkhand,2024
+Anmol Peri,61,Pedestrian Accident,Alive,"Dehradun, Uttarakhand",SUV,2024-02-08,Uttarakhand,2024
+Neelima Chauhan,34,Vehicle-Pedestrian Collision,Alive,"Chhatrapati Sambhajinagar, Maharashtra",Pedestrian,2024-02-10,Maharashtra,2024
+Unni Rama,80,Head-on Collision,Alive,"Silchar, Assam",Auto-rickshaw,2024-02-13,Assam,2024
+Max Sridhar,61,Hit and Run,Alive,"Amritsar, Punjab",Pedestrian,2024-02-14,Punjab,2024
+Fitan Sharma,33,Multi-vehicle Collision,Alive,"Shillong, Meghalaya",SUV,2024-02-15,Meghalaya,2024
+Jalsa Barman,35,Head-on Collision,Alive,"Tezpur, Assam",Pedestrian,2024-02-16,Assam,2024
+Alexander Ravel,23,Vehicle-Pedestrian Collision,Alive,"Mangaluru, Karnataka",Truck,2024-02-17,Karnataka,2024
+Champak Luthra,68,Single-vehicle Crash,Alive,"Guntur, Andhra Pradesh",Pedestrian,2024-02-18,Andhra Pradesh,2024
+Kabir Kannan,32,Vehicle-Pedestrian Collision,Dead,"Ajmer, Rajasthan",Bicycle,2024-02-18,Rajasthan,2024
+Devansh Rama,69,Multi-vehicle Collision,Alive,"Vasco da Gama, Goa",Bicycle,2024-02-19,Goa,2024
+Nakul Chaudhari,75,Side-impact Collision,Alive,"Lucknow, Uttar Pradesh",Truck,2024-02-21,Uttar Pradesh,2024
+Ati Suri,30,Head-on Collision,Alive,"Bengaluru, Karnataka",Auto-rickshaw,2024-02-23,Karnataka,2024
+Oviya Gara,37,Intersection Collision,Alive,"Agatti, Lakshadweep",Car,2024-02-25,Lakshadweep,2024
+Hemani Bains,71,Side-impact Collision,Alive,"Agra, Uttar Pradesh",Truck,2024-02-25,Uttar Pradesh,2024
+Zayyan Seshadri,70,Vehicle-Pedestrian Collision,Alive,"Bokaro, Jharkhand",Truck,2024-02-26,Jharkhand,2024
+Manya Bakshi,66,Side-impact Collision,Alive,"Vadodara, Gujarat",Van,2024-02-27,Gujarat,2024
+Ekansh Varghese,62,Multi-vehicle Collision,Alive,"Dharamshala, Himachal Pradesh",Car,2024-02-28,Himachal Pradesh,2024
+Zarna Barad,43,Hit and Run,Alive,"Vadodara, Gujarat",Auto-rickshaw,2024-02-29,Gujarat,2024
+Matthew Sahota,42,Side-impact Collision,Alive,"Aizawl, Mizoram",SUV,2024-03-01,Mizoram,2024
+Yutika Lata,50,Vehicle-Pedestrian Collision,Alive,"Tawang, Arunachal Pradesh",Truck,2024-03-08,Arunachal Pradesh,2024
+Janaki Kurian,49,Hit and Run,Dead,"Coimbatore, Tamil Nadu",Auto-rickshaw,2024-03-08,Tamil Nadu,2024
+Dayamai Sastry,58,Vehicle-Pedestrian Collision,Alive,"Kargil, Ladakh",Car,2024-03-13,Ladakh,2024
+Reva Sur,24,Pedestrian Accident,Alive,"Agatti, Lakshadweep",Bicycle,2024-03-14,Lakshadweep,2024
+Charita Sem,61,Hit and Run,Alive,"New Delhi, Delhi",Scooter,2024-03-15,Delhi,2024
+Anita Chowdhury,21,Intersection Collision,Alive,"Kochi, Kerala",SUV,2024-03-17,Kerala,2024
+Manthan Comar,39,Intersection Collision,Alive,"Gyalshing, Sikkim",Motorcycle,2024-03-18,Sikkim,2024
+Parth Sani,76,Intersection Collision,Alive,"Coimbatore, Tamil Nadu",Truck,2024-03-18,Tamil Nadu,2024
+Nitara Chander,80,Single-vehicle Crash,Alive,"Gaya, Bihar",Auto-rickshaw,2024-03-22,Bihar,2024
+Devika Nazareth,39,Head-on Collision,Dead,"Margao, Goa",Auto-rickshaw,2024-03-22,Goa,2024
+Gautam Agarwal,80,Rear-end Collision,Alive,"Nongpoh, Meghalaya",Truck,2024-03-26,Meghalaya,2024
+Bhavani Kar,76,Intersection Collision,Alive,"Tiruchirappalli, Tamil Nadu",Auto-rickshaw,2024-03-26,Tamil Nadu,2024
+Farhan Dada,65,Vehicle-Pedestrian Collision,Alive,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",Auto-rickshaw,2024-03-30,Dadra and Nagar Haveli and Daman and Diu,2024
+Ati Pillai,36,Side-impact Collision,Alive,"Kozhikode, Kerala",Bicycle,2024-03-30,Kerala,2024
+Viraj Walla,27,Rear-end Collision,Alive,"Vadodara, Gujarat",Bus,2024-04-03,Gujarat,2024
+Neelima Sengupta,47,Hit and Run,Alive,"Nongpoh, Meghalaya",Motorcycle,2024-04-03,Meghalaya,2024
+Vrinda Mannan,27,Rear-end Collision,Alive,"Amritsar, Punjab",Bicycle,2024-04-05,Punjab,2024
+Dalaja Rastogi,74,Rollover,Alive,"Namchi, Sikkim",Scooter,2024-04-08,Sikkim,2024
+Adya Yohannan,78,Head-on Collision,Alive,"Khammam, Telangana",Pedestrian,2024-04-11,Telangana,2024
+Pavani Raval,71,Pedestrian Accident,Alive,"Aizawl, Mizoram",Bus,2024-04-12,Mizoram,2024
+Isaac Konda,51,Pedestrian Accident,Alive,"Aizawl, Mizoram",Motorcycle,2024-04-14,Mizoram,2024
+Falak Pathak,42,Side-impact Collision,Dead,"Prayagraj, Uttar Pradesh",Auto-rickshaw,2024-04-14,Uttar Pradesh,2024
+Tarak Warrior,19,Single-vehicle Crash,Alive,"Jabalpur, Madhya Pradesh",Truck,2024-04-17,Madhya Pradesh,2024
+Aarush Lanka,55,Pedestrian Accident,Alive,"Guwahati, Assam",Car,2024-04-20,Assam,2024
+Simon Tailor,50,Pedestrian Accident,Alive,"Ambala, Haryana",Pedestrian,2024-04-23,Haryana,2024
+Ansh Sankar,62,Rollover,Alive,"Pune, Maharashtra",Bicycle,2024-04-23,Maharashtra,2024
+Gaurika Johal,52,Pedestrian Accident,Alive,"Kurnool, Andhra Pradesh",Van,2024-04-24,Andhra Pradesh,2024
+Veda Chad,69,Hit and Run,Alive,"Shillong, Meghalaya",SUV,2024-04-25,Meghalaya,2024
+Omya Ghose,45,Head-on Collision,Dead,"Khammam, Telangana",Bicycle,2024-04-26,Telangana,2024
+Gaurav Chawla,20,Rear-end Collision,Alive,"Silchar, Assam",Motorcycle,2024-04-27,Assam,2024
+Zayyan Mohan,65,Single-vehicle Crash,Dead,"Vasco da Gama, Goa",Scooter,2024-04-27,Goa,2024
+Amol Chaudhari,74,Hit and Run,Alive,"Indore, Madhya Pradesh",Scooter,2024-04-27,Madhya Pradesh,2024
+Zaitra Sami,39,Rollover,Alive,"Madurai, Tamil Nadu",Bicycle,2024-05-01,Tamil Nadu,2024
+Pranit Pandit,49,Hit and Run,Alive,"Aizawl, Mizoram",Bicycle,2024-05-05,Mizoram,2024
+Laban Patla,31,Vehicle-Pedestrian Collision,Alive,"Chandigarh, Chandigarh",Car,2024-05-06,Chandigarh,2024
+Chaitaly Karan,63,Rollover,Alive,"Shimla, Himachal Pradesh",Van,2024-05-09,Himachal Pradesh,2024
+Udyati Devan,72,Head-on Collision,Alive,"Durgapur, West Bengal",Van,2024-05-14,West Bengal,2024
+Ishaan Wason,32,Intersection Collision,Alive,"Hisar, Haryana",Van,2024-05-16,Haryana,2024
+Hitesh Banik,70,Rear-end Collision,Alive,"Kollam, Kerala",Auto-rickshaw,2024-05-16,Kerala,2024
+Chanchal Dutta,71,Head-on Collision,Alive,"Karimnagar, Telangana",Truck,2024-05-18,Telangana,2024
+Mohammed Sodhi,55,Hit and Run,Dead,"Kargil, Ladakh",Auto-rickshaw,2024-05-19,Ladakh,2024
+David Sarma,30,Rollover,Alive,"Madurai, Tamil Nadu",Van,2024-05-19,Tamil Nadu,2024
+Priya Rattan,28,Pedestrian Accident,Alive,"Dhanbad, Jharkhand",Pedestrian,2024-05-30,Jharkhand,2024
+Forum Dube,58,Side-impact Collision,Alive,"Gwalior, Madhya Pradesh",SUV,2024-06-06,Madhya Pradesh,2024
+Upma Dayal,21,Rollover,Alive,"Silvassa, Dadra and Nagar Haveli and Daman and Diu",SUV,2024-06-07,Dadra and Nagar Haveli and Daman and Diu,2024
+Megha Mangal,74,Rollover,Alive,"Tura, Meghalaya",Car,2024-06-08,Meghalaya,2024
+Nirja Sekhon,48,Hit and Run,Alive,"Jodhpur, Rajasthan",Truck,2024-06-08,Rajasthan,2024
+Gauri Swaminathan,27,Side-impact Collision,Alive,"Hyderabad, Telangana",Truck,2024-06-11,Telangana,2024
+Naksh Rege,67,Pedestrian Accident,Dead,"Panaji, Goa",Car,2024-06-12,Goa,2024
+Watika Doctor,42,Hit and Run,Dead,"Anantnag, Jammu and Kashmir",Bus,2024-06-14,Jammu and Kashmir,2024
+Bhanumati Biswas,50,Multi-vehicle Collision,Alive,"Dharmanagar, Tripura",Car,2024-06-15,Tripura,2024
+Lajita Vora,26,Side-impact Collision,Alive,"Korba, Chhattisgarh",Auto-rickshaw,2024-06-16,Chhattisgarh,2024
+Gayathri Ravi,66,Pedestrian Accident,Dead,"Salem, Tamil Nadu",Auto-rickshaw,2024-06-18,Tamil Nadu,2024
+Samaksh Patla,40,Rollover,Alive,"Hyderabad, Telangana",Auto-rickshaw,2024-06-18,Telangana,2024
+Ishwar Ramanathan,46,Hit and Run,Dead,"Cuttack, Odisha",Bicycle,2024-06-20,Odisha,2024
+Onkar Kumer,29,Intersection Collision,Dead,"Prayagraj, Uttar Pradesh",Pedestrian,2024-06-21,Uttar Pradesh,2024
+Yachana Pant,19,Rollover,Alive,"Gaya, Bihar",Truck,2024-06-23,Bihar,2024
+Udant Wable,23,Side-impact Collision,Alive,"Puducherry, Puducherry",SUV,2024-06-23,Puducherry,2024
+Garima Lal,54,Rear-end Collision,Alive,"Tura, Meghalaya",Auto-rickshaw,2024-06-24,Meghalaya,2024
+Pallavi Venkataraman,30,Side-impact Collision,Alive,"Haldwani, Uttarakhand",Scooter,2024-06-26,Uttarakhand,2024
+Charita Chacko,44,Intersection Collision,Alive,"Guwahati, Assam",SUV,2024-06-27,Assam,2024
+Michael Narayan,62,Head-on Collision,Alive,"Leh, Ladakh",Bus,2024-06-28,Ladakh,2024
+Udyati Bhardwaj,22,Head-on Collision,Alive,"Agartala, Tripura",Pedestrian,2024-06-29,Tripura,2024
+Yochana Dada,42,Side-impact Collision,Dead,"Asansol, West Bengal",Motorcycle,2024-06-29,West Bengal,2024
+Ryan Mall,59,Vehicle-Pedestrian Collision,Alive,"Chandigarh, Chandigarh",Auto-rickshaw,2024-07-01,Chandigarh,2024
+Suhani Mishra,55,Rear-end Collision,Alive,"Belagavi, Karnataka",Van,2024-07-05,Karnataka,2024
+Hiral Ben,44,Single-vehicle Crash,Alive,"Ajmer, Rajasthan",SUV,2024-07-07,Rajasthan,2024
+Tanvi Brar,50,Multi-vehicle Collision,Dead,"Thrissur, Kerala",Car,2024-07-10,Kerala,2024
+Charan Guha,33,Head-on Collision,Alive,"Roorkee, Uttarakhand",Van,2024-07-11,Uttarakhand,2024
+Hardik Bali,40,Hit and Run,Alive,"Asansol, West Bengal",Auto-rickshaw,2024-07-11,West Bengal,2024
+Tara Shetty,59,Rollover,Alive,"Ludhiana, Punjab",Car,2024-07-12,Punjab,2024
+Bachittar Khatri,59,Pedestrian Accident,Alive,"Nizamabad, Telangana",Scooter,2024-07-16,Telangana,2024
+Elijah Bhagat,61,Single-vehicle Crash,Alive,"Anantnag, Jammu and Kashmir",Pedestrian,2024-07-17,Jammu and Kashmir,2024
+Advay Kakar,67,Rear-end Collision,Alive,"Lunglei, Mizoram",Auto-rickshaw,2024-07-17,Mizoram,2024
+Indrajit Srivastava,28,Head-on Collision,Alive,"Champhai, Mizoram",Van,2024-07-20,Mizoram,2024
+Mugdha Sha,50,Vehicle-Pedestrian Collision,Dead,"Yanam, Puducherry",Bicycle,2024-07-23,Puducherry,2024
+Gautam Mann,24,Multi-vehicle Collision,Alive,"Imphal, Manipur",Van,2024-07-25,Manipur,2024
+Wridesh Luthra,18,Vehicle-Pedestrian Collision,Alive,"Gwalior, Madhya Pradesh",Car,2024-07-29,Madhya Pradesh,2024
+Chatura Bhat,80,Pedestrian Accident,Dead,"Kozhikode, Kerala",Auto-rickshaw,2024-07-30,Kerala,2024
+Aarnav Rai,41,Head-on Collision,Dead,"Tirupati, Andhra Pradesh",SUV,2024-07-31,Andhra Pradesh,2024
+Upkaar Soman,32,Pedestrian Accident,Alive,"Muzaffarpur, Bihar",Auto-rickshaw,2024-08-02,Bihar,2024
+Qabil Sehgal,46,Multi-vehicle Collision,Alive,"Leh, Ladakh",Bicycle,2024-08-02,Ladakh,2024
+Amrita Chauhan,62,Rollover,Dead,"Kargil, Ladakh",Van,2024-08-10,Ladakh,2024
+Bina Kamdar,31,Single-vehicle Crash,Dead,"Jammu, Jammu and Kashmir",Truck,2024-08-11,Jammu and Kashmir,2024
+Inaya Jhaveri,41,Rear-end Collision,Alive,"Tiruchirappalli, Tamil Nadu",Bicycle,2024-08-13,Tamil Nadu,2024
+Ayushman Kaur,19,Rollover,Alive,"Surat, Gujarat",SUV,2024-08-14,Gujarat,2024
+Chakrika Mishra,63,Multi-vehicle Collision,Alive,"Yanam, Puducherry",Van,2024-08-15,Puducherry,2024
+Vihaan Doshi,66,Multi-vehicle Collision,Alive,"Daman, Dadra and Nagar Haveli and Daman and Diu",SUV,2024-08-17,Dadra and Nagar Haveli and Daman and Diu,2024
+Avi Rana,68,Intersection Collision,Alive,"Panipat, Haryana",Auto-rickshaw,2024-08-19,Haryana,2024
+Luke Sura,64,Hit and Run,Alive,"Karaikal, Puducherry",Motorcycle,2024-08-19,Puducherry,2024
+Matthew De,32,Multi-vehicle Collision,Alive,"Mandi, Himachal Pradesh",Truck,2024-08-22,Himachal Pradesh,2024
+Saanvi Bail,53,Pedestrian Accident,Alive,"Cuttack, Odisha",Bus,2024-08-23,Odisha,2024
+Ishwar Tata,56,Pedestrian Accident,Alive,"Kailashahar, Tripura",Scooter,2024-08-24,Tripura,2024
+Netra Deshmukh,19,Hit and Run,Alive,"Jaipur, Rajasthan",Bus,2024-08-25,Rajasthan,2024
+Shaurya Oak,69,Rollover,Alive,"Champhai, Mizoram",Truck,2024-08-29,Mizoram,2024
+Aradhana Kulkarni,25,Rollover,Dead,"Asansol, West Bengal",Motorcycle,2024-08-29,West Bengal,2024
+Ansh Venkataraman,40,Vehicle-Pedestrian Collision,Alive,"Kollam, Kerala",Auto-rickshaw,2024-09-01,Kerala,2024
+Farhan Dash,46,Side-impact Collision,Alive,"Puducherry, Puducherry",Bicycle,2024-09-02,Puducherry,2024
+Yamini Garde,60,Single-vehicle Crash,Alive,"Bhopal, Madhya Pradesh",Van,2024-09-04,Madhya Pradesh,2024
+Luke Sem,34,Multi-vehicle Collision,Alive,"Patna, Bihar",Van,2024-09-13,Bihar,2024
+Aayush Pillai,79,Single-vehicle Crash,Alive,"Mumbai, Maharashtra",Truck,2024-09-14,Maharashtra,2024
+Logan Joshi,76,Intersection Collision,Alive,"Darbhanga, Bihar",Car,2024-09-15,Bihar,2024
+Abhiram Kunda,51,Single-vehicle Crash,Alive,"Chandigarh, Chandigarh",Truck,2024-09-16,Chandigarh,2024
+Oviya Subramanian,35,Rollover,Alive,"Vijayawada, Andhra Pradesh",Bicycle,2024-09-19,Andhra Pradesh,2024
+Ojas Bal,32,Rear-end Collision,Alive,"Chandigarh, Chandigarh",Auto-rickshaw,2024-09-22,Chandigarh,2024
+Liam Khurana,72,Head-on Collision,Alive,"Dimapur, Nagaland",SUV,2024-09-26,Nagaland,2024
+Advika Gupta,50,Head-on Collision,Alive,"Daman, Dadra and Nagar Haveli and Daman and Diu",Auto-rickshaw,2024-09-28,Dadra and Nagar Haveli and Daman and Diu,2024
+Jai Sodhi,50,Hit and Run,Dead,"Thiruvananthapuram, Kerala",Car,2024-09-29,Kerala,2024
+Ojasvi Trivedi,67,Vehicle-Pedestrian Collision,Alive,"Agatti, Lakshadweep",SUV,2024-09-29,Lakshadweep,2024
+Devansh Sanghvi,72,Vehicle-Pedestrian Collision,Alive,"Gwalior, Madhya Pradesh",Van,2024-09-29,Madhya Pradesh,2024
+Ganga Amble,61,Pedestrian Accident,Alive,"Port Blair, Andaman and Nicobar Islands",SUV,2024-10-02,Andaman and Nicobar Islands,2024
+Abeer Mani,22,Rollover,Dead,"Bhilai, Chhattisgarh",Van,2024-10-04,Chhattisgarh,2024
+Aarush Karan,23,Single-vehicle Crash,Alive,"Bhagalpur, Bihar",Van,2024-10-05,Bihar,2024
+Sanaya Tak,62,Multi-vehicle Collision,Dead,"Vadodara, Gujarat",Bicycle,2024-10-05,Gujarat,2024
+Yutika Varty,25,Head-on Collision,Alive,"Kavaratti, Lakshadweep",Bicycle,2024-10-05,Lakshadweep,2024
+Widisha Bali,20,Rollover,Alive,"Vasco da Gama, Goa",Auto-rickshaw,2024-10-08,Goa,2024
+Samarth De,64,Single-vehicle Crash,Alive,"Prayagraj, Uttar Pradesh",SUV,2024-10-10,Uttar Pradesh,2024
+Aayush Golla,49,Intersection Collision,Alive,"Karaikal, Puducherry",Scooter,2024-10-13,Puducherry,2024
+Kavya Parekh,41,Rear-end Collision,Dead,"Ambala, Haryana",Scooter,2024-10-14,Haryana,2024
+Omaja Hora,46,Side-impact Collision,Alive,"Churachandpur, Manipur",Bus,2024-10-20,Manipur,2024
+Warjas Chaudhari,32,Single-vehicle Crash,Dead,"Mandi, Himachal Pradesh",Van,2024-10-23,Himachal Pradesh,2024
+Forum Vaidya,59,Pedestrian Accident,Alive,"Karaikal, Puducherry",SUV,2024-10-25,Puducherry,2024
+Qushi Bedi,42,Hit and Run,Alive,"Diglipur, Andaman and Nicobar Islands",Car,2024-10-27,Andaman and Nicobar Islands,2024
+Pallavi Bose,47,Rollover,Dead,"Bhagalpur, Bihar",SUV,2024-10-27,Bihar,2024
+Rajata Bhatt,39,Head-on Collision,Dead,"Roorkee, Uttarakhand",Car,2024-10-27,Uttarakhand,2024
+Wyatt Sarin,38,Hit and Run,Dead,"Port Blair, Andaman and Nicobar Islands",Bus,2024-10-30,Andaman and Nicobar Islands,2024
+Forum Barad,62,Vehicle-Pedestrian Collision,Alive,"Jammu, Jammu and Kashmir",Van,2024-10-30,Jammu and Kashmir,2024
+Yashoda Wali,79,Side-impact Collision,Alive,"Jamshedpur, Jharkhand",SUV,2024-10-31,Jharkhand,2024
+Yutika Biswas,62,Single-vehicle Crash,Dead,"Tezpur, Assam",SUV,2024-11-05,Assam,2024
+Kabir Singhal,47,Rear-end Collision,Dead,"Kochi, Kerala",Bus,2024-11-05,Kerala,2024
+Noah Cherian,33,Rear-end Collision,Dead,"Nongpoh, Meghalaya",Pedestrian,2024-11-05,Meghalaya,2024
+Zinal Bora,48,Rollover,Alive,"Mumbai, Maharashtra",Scooter,2024-11-09,Maharashtra,2024
+Jai Krishnan,33,Hit and Run,Alive,"Mokokchung, Nagaland",Bus,2024-11-09,Nagaland,2024
+Abeer Chad,53,Pedestrian Accident,Dead,"Chandigarh, Chandigarh",Pedestrian,2024-11-10,Chandigarh,2024
+Bachittar Parmer,25,Multi-vehicle Collision,Alive,"Shillong, Meghalaya",SUV,2024-11-10,Meghalaya,2024
+Aryan Dara,41,Rear-end Collision,Alive,"Port Blair, Andaman and Nicobar Islands",Motorcycle,2024-11-16,Andaman and Nicobar Islands,2024
+Kamala Prakash,46,Intersection Collision,Alive,"Leh, Ladakh",Auto-rickshaw,2024-11-16,Ladakh,2024
+Jagvi Andra,67,Multi-vehicle Collision,Alive,"Dibrugarh, Assam",Truck,2024-11-17,Assam,2024
+Lipika Kata,58,Hit and Run,Alive,"Kollam, Kerala",Truck,2024-11-17,Kerala,2024
+Chatura Date,19,Hit and Run,Alive,"Mumbai, Maharashtra",Car,2024-11-18,Maharashtra,2024
+Chaaya Gokhale,65,Side-impact Collision,Dead,"Shillong, Meghalaya",Van,2024-11-23,Meghalaya,2024
+Ekapad Salvi,54,Rollover,Alive,"Kota, Rajasthan",Car,2024-11-29,Rajasthan,2024
+Chanchal Deo,77,Single-vehicle Crash,Alive,"Panipat, Haryana",Scooter,2024-11-30,Haryana,2024
+Yutika Kata,23,Rollover,Alive,"Pune, Maharashtra",SUV,2024-12-01,Maharashtra,2024
+Falan Anne,64,Hit and Run,Dead,"Port Blair, Andaman and Nicobar Islands",Bus,2024-12-02,Andaman and Nicobar Islands,2024
+Rajata Mane,74,Side-impact Collision,Alive,"Haridwar, Uttarakhand",Bus,2024-12-03,Uttarakhand,2024
+Darsh Kohli,18,Single-vehicle Crash,Dead,"Bhopal, Madhya Pradesh",Bus,2024-12-04,Madhya Pradesh,2024
+Matthew Ravel,33,Single-vehicle Crash,Alive,"Amritsar, Punjab",Bus,2024-12-05,Punjab,2024
+Bina Luthra,32,Head-on Collision,Alive,"Jalandhar, Punjab",Car,2024-12-06,Punjab,2024
+Yatan Bawa,77,Single-vehicle Crash,Dead,"Kailashahar, Tripura",Bicycle,2024-12-06,Tripura,2024
+Baghyawati Wagle,47,Head-on Collision,Alive,"Puducherry, Puducherry",SUV,2024-12-07,Puducherry,2024
+Krishna Sangha,70,Head-on Collision,Alive,"Leh, Ladakh",Auto-rickshaw,2024-12-09,Ladakh,2024
+Harinakshi Thaman,57,Rollover,Alive,"Mokokchung, Nagaland",Van,2024-12-10,Nagaland,2024
+Aradhana Sule,62,Single-vehicle Crash,Alive,"Hyderabad, Telangana",Pedestrian,2024-12-11,Telangana,2024
+Saumya Khatri,30,Single-vehicle Crash,Alive,"Ludhiana, Punjab",Bicycle,2024-12-13,Punjab,2024
+Mahika Pai,66,Intersection Collision,Dead,"Korba, Chhattisgarh",Scooter,2024-12-14,Chhattisgarh,2024
+Pahal Ramaswamy,76,Vehicle-Pedestrian Collision,Alive,"Mysuru, Karnataka",Bus,2024-12-14,Karnataka,2024
+Gaurangi Trivedi,33,Vehicle-Pedestrian Collision,Alive,"Puducherry, Puducherry",Car,2024-12-16,Puducherry,2024
+Faqid Dyal,33,Side-impact Collision,Alive,"Bhubaneswar, Odisha",Car,2024-12-17,Odisha,2024
+Joshua Shanker,52,Intersection Collision,Dead,"Dehradun, Uttarakhand",Truck,2024-12-17,Uttarakhand,2024
+Edhitha Narang,58,Hit and Run,Alive,"Karaikal, Puducherry",Bicycle,2024-12-19,Puducherry,2024
+Matthew Ranganathan,68,Head-on Collision,Alive,"Bokaro, Jharkhand",Motorcycle,2024-12-20,Jharkhand,2024
+Manthan Wason,55,Pedestrian Accident,Alive,"Muzaffarpur, Bihar",Van,2024-12-24,Bihar,2024
+Vasana Kapadia,68,Side-impact Collision,Alive,"Dharamshala, Himachal Pradesh",Pedestrian,2024-12-24,Himachal Pradesh,2024
+Geetika Garde,69,Intersection Collision,Alive,"Kurnool, Andhra Pradesh",Scooter,2024-12-25,Andhra Pradesh,2024
+Ayush Mohanty,19,Head-on Collision,Alive,"Kullu, Himachal Pradesh",Bus,2024-12-28,Himachal Pradesh,2024
+Jason Upadhyay,20,Head-on Collision,Alive,"Cuttack, Odisha",SUV,2024-12-30,Odisha,2024
